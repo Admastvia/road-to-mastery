@@ -1,0 +1,1476 @@
+{
+  "attack": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Chickens or cows in Lumbridge",
+        "xp": 8000,
+        "intensity": "Low",
+        "items": [
+          "Bronze sword"
+        ]
+      },
+      {
+        "min": 20,
+        "method": "Hill giants in Edgeville Dungeon",
+        "xp": 18000,
+        "intensity": "Medium",
+        "items": [
+          "Iron scimitar",
+          "Cooked trout"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Moss giants or giant spiders",
+        "xp": 25000,
+        "intensity": "Medium",
+        "items": [
+          "Mithril scimitar",
+          "Lobster"
+        ]
+      },
+      {
+        "min": 60,
+        "method": "Flesh crawlers in the Stronghold of Security",
+        "xp": 35000,
+        "intensity": "Medium",
+        "items": [
+          "Rune scimitar",
+          "Lobster"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Waterfall Quest, then sand crabs",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Iron scimitar"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Ammonite crabs on Fossil Island",
+        "xp": 45000,
+        "intensity": "Low",
+        "items": [
+          "Rune scimitar"
+        ]
+      },
+      {
+        "min": 70,
+        "method": "Nightmare Zone or slayer",
+        "xp": 80000,
+        "intensity": "Medium",
+        "items": [
+          "Abyssal whip",
+          "Prayer potion(4)"
+        ]
+      }
+    ]
+  },
+  "strength": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Cows, then hill giants",
+        "xp": 10000,
+        "intensity": "Low",
+        "items": [
+          "Bronze sword"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Moss giants",
+        "xp": 25000,
+        "intensity": "Medium",
+        "items": [
+          "Mithril scimitar",
+          "Lobster"
+        ]
+      },
+      {
+        "min": 60,
+        "method": "Flesh crawlers",
+        "xp": 35000,
+        "intensity": "Medium",
+        "items": [
+          "Rune scimitar"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Waterfall Quest into sand crabs",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Iron scimitar"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Ammonite crabs",
+        "xp": 45000,
+        "intensity": "Low",
+        "items": [
+          "Rune scimitar"
+        ]
+      },
+      {
+        "min": 70,
+        "method": "Nightmare Zone",
+        "xp": 90000,
+        "intensity": "Medium",
+        "items": [
+          "Abyssal whip"
+        ]
+      }
+    ]
+  },
+  "defence": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Defensive melee on hill giants",
+        "xp": 15000,
+        "intensity": "Medium",
+        "items": [
+          "Iron scimitar",
+          "Iron platebody"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Obor or moss giants",
+        "xp": 22000,
+        "intensity": "Medium",
+        "items": [
+          "Mithril platebody"
+        ]
+      },
+      {
+        "min": 60,
+        "method": "Flesh crawlers on defensive",
+        "xp": 30000,
+        "intensity": "Medium",
+        "items": [
+          "Rune platebody"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Holy Grail and waterfall, then crabs",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Iron platebody"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Ammonite crabs defensive",
+        "xp": 40000,
+        "intensity": "Low",
+        "items": [
+          "Rune platebody"
+        ]
+      },
+      {
+        "min": 70,
+        "method": "Nightmare Zone defensive",
+        "xp": 80000,
+        "intensity": "Medium",
+        "items": [
+          "Abyssal whip"
+        ]
+      }
+    ]
+  },
+  "hitpoints": {
+    "f2p": [
+      {
+        "min": 10,
+        "method": "Any combat training",
+        "xp": 15000,
+        "intensity": "Low",
+        "items": [
+          "Lobster"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Flesh crawlers or hill giants",
+        "xp": 30000,
+        "intensity": "Medium",
+        "items": [
+          "Lobster"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 10,
+        "method": "Sand crabs or slayer",
+        "xp": 35000,
+        "intensity": "Low",
+        "items": [
+          "Monkfish"
+        ]
+      },
+      {
+        "min": 70,
+        "method": "Nightmare Zone or bossing",
+        "xp": 80000,
+        "intensity": "Medium",
+        "items": [
+          "Shark"
+        ]
+      }
+    ]
+  },
+  "ranged": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Chickens with a shortbow",
+        "xp": 7000,
+        "intensity": "Low",
+        "items": [
+          "Shortbow",
+          "Bronze arrow"
+        ]
+      },
+      {
+        "min": 20,
+        "method": "Hill giants safespot",
+        "xp": 18000,
+        "intensity": "Low",
+        "items": [
+          "Oak shortbow",
+          "Iron arrow"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Moss giants or oglasses safespot",
+        "xp": 25000,
+        "intensity": "Low",
+        "items": [
+          "Maple shortbow",
+          "Mithril arrow"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Ogresses in Corsair Cove",
+        "xp": 35000,
+        "intensity": "Medium",
+        "items": [
+          "Maple shortbow",
+          "Adamant arrow"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Sand crabs with bone crossbow",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Dorgeshuun crossbow",
+          "Bone bolts"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Ammonite crabs with rune knives",
+        "xp": 50000,
+        "intensity": "Low",
+        "items": [
+          "Rune knife"
+        ]
+      },
+      {
+        "min": 75,
+        "method": "Chinning in MM2 caves or toxic blowpipe slayer",
+        "xp": 150000,
+        "intensity": "High",
+        "items": [
+          "Red chinchompa"
+        ]
+      }
+    ]
+  },
+  "prayer": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Bury big bones from hill giants",
+        "xp": 8000,
+        "intensity": "Low",
+        "items": [
+          "Big bones"
+        ]
+      },
+      {
+        "min": 30,
+        "method": "Bank at Edgeville and bury big bones",
+        "xp": 15000,
+        "intensity": "Low",
+        "items": [
+          "Big bones"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest lamps, then dragon bones at a gilded altar",
+        "xp": 40000,
+        "intensity": "Medium",
+        "items": [
+          "Dragon bones"
+        ]
+      },
+      {
+        "min": 43,
+        "method": "Dragon bones at a gilded altar",
+        "xp": 250000,
+        "intensity": "High",
+        "items": [
+          "Dragon bones",
+          "Burning amulet"
+        ]
+      },
+      {
+        "min": 70,
+        "method": "Superior dragon bones or ensouled heads",
+        "xp": 350000,
+        "intensity": "High",
+        "items": [
+          "Superior dragon bones"
+        ]
+      }
+    ]
+  },
+  "magic": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Strike spells on chickens",
+        "xp": 8000,
+        "intensity": "Low",
+        "items": [
+          "Mind rune",
+          "Air rune"
+        ]
+      },
+      {
+        "min": 13,
+        "method": "Fire strike hill giants",
+        "xp": 18000,
+        "intensity": "Medium",
+        "items": [
+          "Mind rune",
+          "Fire rune"
+        ]
+      },
+      {
+        "min": 35,
+        "method": "Telekinetic grab or fire bolt",
+        "xp": 25000,
+        "intensity": "Low",
+        "items": [
+          "Chaos rune"
+        ]
+      },
+      {
+        "min": 55,
+        "method": "High Level Alchemy",
+        "xp": 65000,
+        "intensity": "Low",
+        "items": [
+          "Nature rune",
+          "Fire rune"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest rewards, then splash or combat spells",
+        "xp": 15000,
+        "intensity": "Low",
+        "items": [
+          "Mind rune"
+        ]
+      },
+      {
+        "min": 55,
+        "method": "High Level Alchemy",
+        "xp": 78000,
+        "intensity": "Low",
+        "items": [
+          "Nature rune",
+          "Fire rune"
+        ]
+      },
+      {
+        "min": 77,
+        "method": "Burst or barrage dust devils",
+        "xp": 120000,
+        "intensity": "High",
+        "items": [
+          "Death rune",
+          "Blood rune"
+        ]
+      }
+    ]
+  },
+  "runecraft": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Air runes after Rune Mysteries",
+        "xp": 5000,
+        "intensity": "Medium",
+        "items": [
+          "Air talisman",
+          "Rune essence"
+        ]
+      },
+      {
+        "min": 14,
+        "method": "Fire runes",
+        "xp": 8000,
+        "intensity": "Medium",
+        "items": [
+          "Fire talisman",
+          "Rune essence"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest lamps, then Guardians of the Rift",
+        "xp": 15000,
+        "intensity": "Medium",
+        "items": [
+          "Air talisman"
+        ]
+      },
+      {
+        "min": 27,
+        "method": "Guardians of the Rift",
+        "xp": 40000,
+        "intensity": "High",
+        "items": [
+          "Air talisman",
+          "Catalytic talisman"
+        ]
+      },
+      {
+        "min": 77,
+        "method": "Blood runes at Arceuus",
+        "xp": 38000,
+        "intensity": "Low",
+        "items": [
+          "Dark essence block"
+        ]
+      }
+    ]
+  },
+  "construction": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Members only skill — switch to a members world",
+        "xp": 0,
+        "intensity": "Low",
+        "items": []
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Daddy's Home, then oak chairs or crude chairs",
+        "xp": 15000,
+        "intensity": "Medium",
+        "items": [
+          "Hammer",
+          "Saw",
+          "Oak plank"
+        ]
+      },
+      {
+        "min": 33,
+        "method": "Oak larders",
+        "xp": 480000,
+        "intensity": "High",
+        "items": [
+          "Oak plank",
+          "Hammer",
+          "Saw"
+        ]
+      },
+      {
+        "min": 52,
+        "method": "Mahogany tables",
+        "xp": 900000,
+        "intensity": "High",
+        "items": [
+          "Mahogany plank",
+          "Steel bar"
+        ]
+      },
+      {
+        "min": 74,
+        "method": "Oak dungeon doors or mahogany benches",
+        "xp": 1000000,
+        "intensity": "High",
+        "items": [
+          "Mahogany plank"
+        ]
+      }
+    ]
+  },
+  "agility": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Gnome Stronghold Agility Course",
+        "xp": 8000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 20,
+        "method": "Continue gnome course or Draynor rooftop if members",
+        "xp": 9000,
+        "intensity": "Medium",
+        "items": []
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Gnome Stronghold, then Draynor rooftop",
+        "xp": 10000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 30,
+        "method": "Varrock rooftop",
+        "xp": 14000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 40,
+        "method": "Canifis rooftop with graceful",
+        "xp": 22000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 60,
+        "method": "Seers' Village rooftop with Kandarin hard diary",
+        "xp": 55000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 70,
+        "method": "Pollnivneach or Rellekka rooftops",
+        "xp": 60000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 90,
+        "method": "Ardougne rooftop",
+        "xp": 62000,
+        "intensity": "High",
+        "items": []
+      }
+    ]
+  },
+  "herblore": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Members only skill — switch to a members world",
+        "xp": 0,
+        "intensity": "Low",
+        "items": []
+      }
+    ],
+    "members": [
+      {
+        "min": 3,
+        "method": "Druidic Ritual, then attack potions",
+        "xp": 20000,
+        "intensity": "Medium",
+        "items": [
+          "Guam potion (unf)",
+          "Eye of newt"
+        ]
+      },
+      {
+        "min": 38,
+        "method": "Prayer potions",
+        "xp": 80000,
+        "intensity": "Medium",
+        "items": [
+          "Ranarr potion (unf)",
+          "Snape grass"
+        ]
+      },
+      {
+        "min": 52,
+        "method": "Super energy or prayer potions",
+        "xp": 100000,
+        "intensity": "Medium",
+        "items": [
+          "Avantoe potion (unf)"
+        ]
+      },
+      {
+        "min": 69,
+        "method": "Super restores or ranging potions",
+        "xp": 150000,
+        "intensity": "High",
+        "items": [
+          "Snapdragon potion (unf)"
+        ]
+      }
+    ]
+  },
+  "thieving": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Men and women in Lumbridge or Varrock",
+        "xp": 8000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 25,
+        "method": "Fruit stalls in Hosidius if members, otherwise warriors",
+        "xp": 15000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 40,
+        "method": "Master farmers if members, otherwise knights of Ardougne later",
+        "xp": 20000,
+        "intensity": "Medium",
+        "items": [
+          "Jug of wine"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Men, then fruit stalls in Hosidius",
+        "xp": 15000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 25,
+        "method": "Fruit stalls",
+        "xp": 40000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 55,
+        "method": "Blackjacking or knights of Ardougne with Ardougne cloak",
+        "xp": 90000,
+        "intensity": "High",
+        "items": [
+          "Oak blackjack"
+        ]
+      },
+      {
+        "min": 75,
+        "method": "Pyramid plunder or elves",
+        "xp": 180000,
+        "intensity": "High",
+        "items": [
+          "Sceptre of the gods"
+        ]
+      }
+    ]
+  },
+  "crafting": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Leather gloves, then gold jewellery",
+        "xp": 8000,
+        "intensity": "Medium",
+        "items": [
+          "Needle",
+          "Thread",
+          "Leather"
+        ]
+      },
+      {
+        "min": 20,
+        "method": "Gold rings or amulets at Al Kharid furnace",
+        "xp": 20000,
+        "intensity": "Medium",
+        "items": [
+          "Gold bar",
+          "Ring mould"
+        ]
+      },
+      {
+        "min": 46,
+        "method": "Unpowered orbs or gold bracelets",
+        "xp": 35000,
+        "intensity": "Medium",
+        "items": [
+          "Gold bar",
+          "Bracelet mould"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest XP, then gem cutting",
+        "xp": 20000,
+        "intensity": "Medium",
+        "items": [
+          "Chisel",
+          "Sapphire"
+        ]
+      },
+      {
+        "min": 46,
+        "method": "Unpowered battlestaves or lanterns",
+        "xp": 80000,
+        "intensity": "Medium",
+        "items": [
+          "Molten glass",
+          "Glassblowing pipe"
+        ]
+      },
+      {
+        "min": 77,
+        "method": "Black d'hide bodies or air battlestaves",
+        "xp": 250000,
+        "intensity": "High",
+        "items": [
+          "Black dragon leather",
+          "Needle",
+          "Thread"
+        ]
+      }
+    ]
+  },
+  "fletching": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Arrow shafts, then headless arrows",
+        "xp": 6000,
+        "intensity": "Low",
+        "items": [
+          "Knife",
+          "Logs",
+          "Feather"
+        ]
+      },
+      {
+        "min": 20,
+        "method": "Oak shortbows",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Knife",
+          "Oak logs",
+          "Bow string"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Maple or yew longbows",
+        "xp": 40000,
+        "intensity": "Low",
+        "items": [
+          "Knife",
+          "Maple logs",
+          "Bow string"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Arrow shafts into maple shortbows",
+        "xp": 25000,
+        "intensity": "Low",
+        "items": [
+          "Knife",
+          "Maple logs"
+        ]
+      },
+      {
+        "min": 55,
+        "method": "Broad arrows or maple longbows",
+        "xp": 70000,
+        "intensity": "Low",
+        "items": [
+          "Broad arrowheads",
+          "Feather"
+        ]
+      },
+      {
+        "min": 80,
+        "method": "Magic longbows or dragon darts",
+        "xp": 200000,
+        "intensity": "Medium",
+        "items": [
+          "Magic logs",
+          "Bow string"
+        ]
+      }
+    ]
+  },
+  "slayer": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Members only skill — switch to a members world",
+        "xp": 0,
+        "intensity": "Low",
+        "items": []
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Turael / Spria for points and starter tasks",
+        "xp": 8000,
+        "intensity": "Medium",
+        "items": [
+          "Lobster"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Vannaka or Chaeldar tasks",
+        "xp": 20000,
+        "intensity": "Medium",
+        "items": [
+          "Monkfish",
+          "Prayer potion(4)"
+        ]
+      },
+      {
+        "min": 70,
+        "method": "Konar or Nieve, bursting where possible",
+        "xp": 35000,
+        "intensity": "High",
+        "items": [
+          "Shark",
+          "Prayer potion(4)"
+        ]
+      },
+      {
+        "min": 85,
+        "method": "Duradel",
+        "xp": 45000,
+        "intensity": "High",
+        "items": [
+          "Shark"
+        ]
+      }
+    ]
+  },
+  "hunter": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Members only skill — switch to a members world",
+        "xp": 0,
+        "intensity": "Low",
+        "items": []
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Natural history quiz, then crimson swifts",
+        "xp": 8000,
+        "intensity": "Medium",
+        "items": [
+          "Bird snare"
+        ]
+      },
+      {
+        "min": 9,
+        "method": "Birdhouses between other tasks",
+        "xp": 5000,
+        "intensity": "Low",
+        "items": [
+          "Bird house",
+          "Clockwork"
+        ]
+      },
+      {
+        "min": 43,
+        "method": "Falconry or swamp lizards",
+        "xp": 50000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 63,
+        "method": "Red or black chinchompas",
+        "xp": 90000,
+        "intensity": "High",
+        "items": [
+          "Box trap"
+        ]
+      },
+      {
+        "min": 80,
+        "method": "Herbiboar or black chins",
+        "xp": 140000,
+        "intensity": "High",
+        "items": [
+          "Magic butterfly net"
+        ]
+      }
+    ]
+  },
+  "mining": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Copper and tin south-west of Lumbridge",
+        "xp": 8000,
+        "intensity": "Low",
+        "items": [
+          "Bronze pickaxe"
+        ]
+      },
+      {
+        "min": 15,
+        "method": "Iron ore at Al Kharid or Varrock east",
+        "xp": 25000,
+        "intensity": "Medium",
+        "items": [
+          "Iron pickaxe"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Iron ore or coal",
+        "xp": 20000,
+        "intensity": "Medium",
+        "items": [
+          "Mithril pickaxe"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest XP, then iron or Motherlode",
+        "xp": 15000,
+        "intensity": "Low",
+        "items": [
+          "Iron pickaxe"
+        ]
+      },
+      {
+        "min": 30,
+        "method": "Motherlode Mine",
+        "xp": 35000,
+        "intensity": "Low",
+        "items": [
+          "Adamant pickaxe"
+        ]
+      },
+      {
+        "min": 61,
+        "method": "Volcanic Mine or Motherlode with dragon pickaxe",
+        "xp": 60000,
+        "intensity": "High",
+        "items": [
+          "Dragon pickaxe"
+        ]
+      },
+      {
+        "min": 70,
+        "method": "Blast mine or amethyst later",
+        "xp": 55000,
+        "intensity": "Medium",
+        "items": [
+          "Dragon pickaxe"
+        ]
+      }
+    ]
+  },
+  "smithing": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "The Knight's Sword, then bronze/iron bars",
+        "xp": 15000,
+        "intensity": "Medium",
+        "items": [
+          "Hammer",
+          "Iron bar"
+        ]
+      },
+      {
+        "min": 30,
+        "method": "Steel platebodies or anvils at Varrock",
+        "xp": 35000,
+        "intensity": "Medium",
+        "items": [
+          "Hammer",
+          "Steel bar"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Mithril or adamant dart tips / platebodies",
+        "xp": 50000,
+        "intensity": "Medium",
+        "items": [
+          "Hammer",
+          "Mithril bar"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Knight's Sword and Sleeping Giants",
+        "xp": 20000,
+        "intensity": "Medium",
+        "items": [
+          "Hammer"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Giants' Foundry",
+        "xp": 80000,
+        "intensity": "High",
+        "items": [
+          "Iron bar",
+          "Steel bar"
+        ]
+      },
+      {
+        "min": 70,
+        "method": "Blast Furnace gold or adamant/rune platebodies",
+        "xp": 300000,
+        "intensity": "High",
+        "items": [
+          "Gold ore",
+          "Goldsmith gauntlets"
+        ]
+      }
+    ]
+  },
+  "fishing": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Shrimp and anchovies in Lumbridge swamp",
+        "xp": 5000,
+        "intensity": "Low",
+        "items": [
+          "Small fishing net"
+        ]
+      },
+      {
+        "min": 20,
+        "method": "Fly fish trout in Lumbridge",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Fly fishing rod",
+          "Feather"
+        ]
+      },
+      {
+        "min": 40,
+        "method": "Lobsters in Karamja",
+        "xp": 25000,
+        "intensity": "Low",
+        "items": [
+          "Lobster pot"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest XP, then fly fishing",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Fly fishing rod",
+          "Feather"
+        ]
+      },
+      {
+        "min": 58,
+        "method": "Barbarian fishing",
+        "xp": 55000,
+        "intensity": "Medium",
+        "items": [
+          "Barbarian rod",
+          "Feather"
+        ]
+      },
+      {
+        "min": 62,
+        "method": "Monkfish or sacred eels later",
+        "xp": 40000,
+        "intensity": "Low",
+        "items": [
+          "Small fishing net"
+        ]
+      },
+      {
+        "min": 82,
+        "method": "Minnows or anglerfish",
+        "xp": 50000,
+        "intensity": "Medium",
+        "items": [
+          "Small fishing net"
+        ]
+      }
+    ]
+  },
+  "cooking": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Cook shrimp, then trout at Lumbridge range",
+        "xp": 15000,
+        "intensity": "Low",
+        "items": [
+          "Raw trout"
+        ]
+      },
+      {
+        "min": 30,
+        "method": "Cook lobsters in Al Kharid or Rogues' Den later",
+        "xp": 40000,
+        "intensity": "Low",
+        "items": [
+          "Raw lobster"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Swordfish or wines of Zamorak",
+        "xp": 150000,
+        "intensity": "Medium",
+        "items": [
+          "Jug of water",
+          "Grapes"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest XP, then wines",
+        "xp": 30000,
+        "intensity": "Medium",
+        "items": [
+          "Jug of water",
+          "Grapes"
+        ]
+      },
+      {
+        "min": 35,
+        "method": "Wines of Zamorak",
+        "xp": 400000,
+        "intensity": "Medium",
+        "items": [
+          "Jug of water",
+          "Grapes"
+        ]
+      },
+      {
+        "min": 80,
+        "method": "Karambwans in Hosidius",
+        "xp": 250000,
+        "intensity": "Medium",
+        "items": [
+          "Raw karambwan"
+        ]
+      }
+    ]
+  },
+  "firemaking": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Burn logs west of Lumbridge",
+        "xp": 15000,
+        "intensity": "Low",
+        "items": [
+          "Tinderbox",
+          "Logs"
+        ]
+      },
+      {
+        "min": 15,
+        "method": "Burn oak logs",
+        "xp": 30000,
+        "intensity": "Low",
+        "items": [
+          "Tinderbox",
+          "Oak logs"
+        ]
+      },
+      {
+        "min": 30,
+        "method": "Burn willow logs at Grand Exchange",
+        "xp": 50000,
+        "intensity": "Low",
+        "items": [
+          "Tinderbox",
+          "Willow logs"
+        ]
+      },
+      {
+        "min": 45,
+        "method": "Maple or yew logs",
+        "xp": 70000,
+        "intensity": "Low",
+        "items": [
+          "Tinderbox",
+          "Maple logs"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest lamps, then oak/willow",
+        "xp": 30000,
+        "intensity": "Low",
+        "items": [
+          "Tinderbox",
+          "Oak logs"
+        ]
+      },
+      {
+        "min": 35,
+        "method": "Wintertodt",
+        "xp": 150000,
+        "intensity": "High",
+        "items": [
+          "Tinderbox",
+          "Hammer",
+          "Knife"
+        ]
+      },
+      {
+        "min": 50,
+        "method": "Wintertodt or maple logs",
+        "xp": 200000,
+        "intensity": "High",
+        "items": [
+          "Tinderbox"
+        ]
+      }
+    ]
+  },
+  "woodcutting": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Regular trees around Lumbridge",
+        "xp": 8000,
+        "intensity": "Low",
+        "items": [
+          "Bronze axe"
+        ]
+      },
+      {
+        "min": 15,
+        "method": "Oak trees",
+        "xp": 18000,
+        "intensity": "Low",
+        "items": [
+          "Iron axe"
+        ]
+      },
+      {
+        "min": 30,
+        "method": "Willow trees in Draynor",
+        "xp": 30000,
+        "intensity": "Low",
+        "items": [
+          "Mithril axe"
+        ]
+      },
+      {
+        "min": 60,
+        "method": "Yew trees",
+        "xp": 35000,
+        "intensity": "Low",
+        "items": [
+          "Rune axe"
+        ]
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest XP, then oaks and willows",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Iron axe"
+        ]
+      },
+      {
+        "min": 35,
+        "method": "Teak trees or sulliusceps later",
+        "xp": 60000,
+        "intensity": "Medium",
+        "items": [
+          "Adamant axe"
+        ]
+      },
+      {
+        "min": 60,
+        "method": "Sulliusceps on Fossil Island",
+        "xp": 80000,
+        "intensity": "High",
+        "items": [
+          "Dragon axe"
+        ]
+      },
+      {
+        "min": 75,
+        "method": "Redwoods in the Woodcutting Guild",
+        "xp": 70000,
+        "intensity": "Low",
+        "items": [
+          "Dragon axe"
+        ]
+      }
+    ]
+  },
+  "farming": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Members only skill — switch to a members world",
+        "xp": 0,
+        "intensity": "Low",
+        "items": []
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Quest XP, then potato and hop runs",
+        "xp": 5000,
+        "intensity": "Low",
+        "items": [
+          "Rake",
+          "Seed dibber",
+          "Spade"
+        ]
+      },
+      {
+        "min": 15,
+        "method": "Oak and willow tree runs",
+        "xp": 15000,
+        "intensity": "Low",
+        "items": [
+          "Oak sapling",
+          "Willow sapling"
+        ]
+      },
+      {
+        "min": 32,
+        "method": "Ranarr herb runs and fruit trees",
+        "xp": 20000,
+        "intensity": "Low",
+        "items": [
+          "Ranarr seed",
+          "Rake"
+        ]
+      },
+      {
+        "min": 75,
+        "method": "Snapdragon / torstol and palm trees",
+        "xp": 30000,
+        "intensity": "Low",
+        "items": [
+          "Snapdragon seed"
+        ]
+      }
+    ]
+  },
+  "sailing": {
+    "f2p": [
+      {
+        "min": 1,
+        "method": "Members only skill — switch to a members world",
+        "xp": 0,
+        "intensity": "Low",
+        "items": []
+      }
+    ],
+    "members": [
+      {
+        "min": 1,
+        "method": "Pandemonium, then courier tasks",
+        "xp": 15000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 20,
+        "method": "Barracuda trials or shipwreck salvaging",
+        "xp": 35000,
+        "intensity": "Medium",
+        "items": []
+      },
+      {
+        "min": 50,
+        "method": "Higher-level courier and salvage routes",
+        "xp": 60000,
+        "intensity": "Medium",
+        "items": []
+      }
+    ]
+  }
+}

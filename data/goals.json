@@ -1,0 +1,5353 @@
+{
+  "categories": [
+    {
+      "id": "diaries",
+      "title": "Diaries",
+      "why": "Easy through Elite Achievement Diaries.",
+      "icon": "Achievement_diary_cape.png",
+      "items": [
+        {
+          "id": "ardougne-diary-easy",
+          "title": "Ardougne Diary Easy",
+          "why": "Easy Ardougne Achievement Diary.",
+          "wiki": "Ardougne Diary#Easy",
+          "icon": "Ardougne_cloak_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "thieving",
+              "level": 5
+            }
+          ],
+          "quests": [
+            "Biohazard",
+            "Rune Mysteries"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "ardougne-diary-medium",
+          "title": "Ardougne Diary Medium",
+          "why": "Medium Ardougne Achievement Diary.",
+          "wiki": "Ardougne Diary#Medium",
+          "icon": "Ardougne_cloak_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "strength",
+              "level": 38
+            },
+            {
+              "skill": "agility",
+              "level": 39
+            },
+            {
+              "skill": "ranged",
+              "level": 25
+            },
+            {
+              "skill": "thieving",
+              "level": 38
+            },
+            {
+              "skill": "crafting",
+              "level": 49
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 51
+            },
+            {
+              "skill": "woodcutting",
+              "level": 36
+            },
+            {
+              "skill": "farming",
+              "level": 31
+            },
+            {
+              "skill": "construction",
+              "level": 10
+            }
+          ],
+          "quests": [
+            "Enlightened Journey",
+            "The Hand in the Sand",
+            "Rune Mysteries",
+            "Tower of Life",
+            "Underground Pass"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "ardougne-diary-hard",
+          "title": "Ardougne Diary Hard",
+          "why": "Hard Ardougne Achievement Diary.",
+          "wiki": "Ardougne Diary#Hard",
+          "icon": "Ardougne_cloak_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 52
+            },
+            {
+              "skill": "strength",
+              "level": 50
+            },
+            {
+              "skill": "agility",
+              "level": 56
+            },
+            {
+              "skill": "smithing",
+              "level": 68
+            },
+            {
+              "skill": "herblore",
+              "level": 45
+            },
+            {
+              "skill": "fishing",
+              "level": 53
+            },
+            {
+              "skill": "ranged",
+              "level": 60
+            },
+            {
+              "skill": "thieving",
+              "level": 72
+            },
+            {
+              "skill": "cooking",
+              "level": 53
+            },
+            {
+              "skill": "prayer",
+              "level": 42
+            },
+            {
+              "skill": "crafting",
+              "level": 50
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 66
+            },
+            {
+              "skill": "fletching",
+              "level": 5
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "runecraft",
+              "level": 65
+            },
+            {
+              "skill": "farming",
+              "level": 70
+            },
+            {
+              "skill": "construction",
+              "level": 50
+            },
+            {
+              "skill": "hunter",
+              "level": 59
+            }
+          ],
+          "quests": [
+            "Enlightened Journey",
+            "The Hand in the Sand",
+            "Legends' Quest",
+            "Monkey Madness I",
+            "Mourning's End Part II",
+            "Rune Mysteries",
+            "Tower of Life",
+            "Watchtower"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "ardougne-diary-elite",
+          "title": "Ardougne Diary Elite",
+          "why": "Elite Ardougne Achievement Diary.",
+          "wiki": "Ardougne Diary#Elite",
+          "icon": "Ardougne_cloak_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 52
+            },
+            {
+              "skill": "strength",
+              "level": 50
+            },
+            {
+              "skill": "agility",
+              "level": 90
+            },
+            {
+              "skill": "smithing",
+              "level": 91
+            },
+            {
+              "skill": "herblore",
+              "level": 45
+            },
+            {
+              "skill": "fishing",
+              "level": 81
+            },
+            {
+              "skill": "ranged",
+              "level": 60
+            },
+            {
+              "skill": "thieving",
+              "level": 82
+            },
+            {
+              "skill": "cooking",
+              "level": 91
+            },
+            {
+              "skill": "prayer",
+              "level": 42
+            },
+            {
+              "skill": "crafting",
+              "level": 50
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 94
+            },
+            {
+              "skill": "fletching",
+              "level": 69
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "runecraft",
+              "level": 65
+            },
+            {
+              "skill": "farming",
+              "level": 85
+            },
+            {
+              "skill": "construction",
+              "level": 50
+            },
+            {
+              "skill": "hunter",
+              "level": 59
+            }
+          ],
+          "quests": [
+            "Desert Treasure I",
+            "Enlightened Journey",
+            "The Hand in the Sand",
+            "Haunted Mine",
+            "Legends' Quest",
+            "Monkey Madness I",
+            "Mourning's End Part II",
+            "Rune Mysteries",
+            "Tower of Life",
+            "Watchtower"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "desert-diary-easy",
+          "title": "Desert Diary Easy",
+          "why": "Easy Desert Achievement Diary.",
+          "wiki": "Desert Diary#Easy",
+          "icon": "Desert_amulet_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "thieving",
+              "level": 21
+            },
+            {
+              "skill": "hunter",
+              "level": 5
+            }
+          ],
+          "quests": [],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "desert-diary-medium",
+          "title": "Desert Diary Medium",
+          "why": "Medium Desert Achievement Diary.",
+          "wiki": "Desert Diary#Medium",
+          "icon": "Desert_amulet_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 37
+            },
+            {
+              "skill": "agility",
+              "level": 30
+            },
+            {
+              "skill": "herblore",
+              "level": 36
+            },
+            {
+              "skill": "ranged",
+              "level": 37
+            },
+            {
+              "skill": "thieving",
+              "level": 37
+            },
+            {
+              "skill": "prayer",
+              "level": 43
+            },
+            {
+              "skill": "crafting",
+              "level": 50
+            },
+            {
+              "skill": "firemaking",
+              "level": 45
+            },
+            {
+              "skill": "magic",
+              "level": 39
+            },
+            {
+              "skill": "woodcutting",
+              "level": 35
+            },
+            {
+              "skill": "slayer",
+              "level": 22
+            },
+            {
+              "skill": "construction",
+              "level": 20
+            },
+            {
+              "skill": "hunter",
+              "level": 47
+            }
+          ],
+          "quests": [
+            "Eagles' Peak",
+            "Enakhra's Lament",
+            "The Golem",
+            "Spirits of the Elid"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "desert-diary-hard",
+          "title": "Desert Diary Hard",
+          "why": "Hard Desert Achievement Diary.",
+          "wiki": "Desert Diary#Hard",
+          "icon": "Desert_amulet_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "attack",
+              "level": 50
+            },
+            {
+              "skill": "mining",
+              "level": 60
+            },
+            {
+              "skill": "agility",
+              "level": 70
+            },
+            {
+              "skill": "smithing",
+              "level": 68
+            },
+            {
+              "skill": "defence",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 36
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 65
+            },
+            {
+              "skill": "prayer",
+              "level": 43
+            },
+            {
+              "skill": "crafting",
+              "level": 61
+            },
+            {
+              "skill": "firemaking",
+              "level": 60
+            },
+            {
+              "skill": "magic",
+              "level": 68
+            },
+            {
+              "skill": "fletching",
+              "level": 10
+            },
+            {
+              "skill": "woodcutting",
+              "level": 55
+            },
+            {
+              "skill": "slayer",
+              "level": 65
+            },
+            {
+              "skill": "construction",
+              "level": 20
+            },
+            {
+              "skill": "hunter",
+              "level": 47
+            }
+          ],
+          "quests": [
+            "Contact!",
+            "Desert Treasure I",
+            "Dream Mentor",
+            "Eagles' Peak",
+            "Enakhra's Lament",
+            "The Feud",
+            "The Golem",
+            "Spirits of the Elid"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "desert-diary-elite",
+          "title": "Desert Diary Elite",
+          "why": "Elite Desert Achievement Diary.",
+          "wiki": "Desert Diary#Elite",
+          "icon": "Desert_amulet_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "attack",
+              "level": 50
+            },
+            {
+              "skill": "mining",
+              "level": 60
+            },
+            {
+              "skill": "agility",
+              "level": 70
+            },
+            {
+              "skill": "smithing",
+              "level": 68
+            },
+            {
+              "skill": "defence",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 36
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 91
+            },
+            {
+              "skill": "cooking",
+              "level": 85
+            },
+            {
+              "skill": "prayer",
+              "level": 85
+            },
+            {
+              "skill": "crafting",
+              "level": 61
+            },
+            {
+              "skill": "firemaking",
+              "level": 60
+            },
+            {
+              "skill": "magic",
+              "level": 94
+            },
+            {
+              "skill": "fletching",
+              "level": 95
+            },
+            {
+              "skill": "woodcutting",
+              "level": 55
+            },
+            {
+              "skill": "slayer",
+              "level": 65
+            },
+            {
+              "skill": "construction",
+              "level": 78
+            },
+            {
+              "skill": "hunter",
+              "level": 47
+            }
+          ],
+          "quests": [
+            "Contact!",
+            "Desert Treasure I",
+            "Dream Mentor",
+            "Eagles' Peak",
+            "Enakhra's Lament",
+            "The Feud",
+            "The Golem",
+            "Spirits of the Elid"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "falador-diary-easy",
+          "title": "Falador Diary Easy",
+          "why": "Easy Falador Achievement Diary.",
+          "wiki": "Falador Diary#Easy",
+          "icon": "Falador_shield_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 10
+            },
+            {
+              "skill": "agility",
+              "level": 5
+            },
+            {
+              "skill": "smithing",
+              "level": 13
+            },
+            {
+              "skill": "construction",
+              "level": 16
+            }
+          ],
+          "quests": [
+            "Doric's Quest",
+            "The Knight's Sword"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "falador-diary-medium",
+          "title": "Falador Diary Medium",
+          "why": "Medium Falador Achievement Diary.",
+          "wiki": "Falador Diary#Medium",
+          "icon": "Falador_shield_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 40
+            },
+            {
+              "skill": "strength",
+              "level": 37
+            },
+            {
+              "skill": "agility",
+              "level": 42
+            },
+            {
+              "skill": "smithing",
+              "level": 13
+            },
+            {
+              "skill": "defence",
+              "level": 20
+            },
+            {
+              "skill": "ranged",
+              "level": 19
+            },
+            {
+              "skill": "thieving",
+              "level": 40
+            },
+            {
+              "skill": "cooking",
+              "level": 20
+            },
+            {
+              "skill": "prayer",
+              "level": 10
+            },
+            {
+              "skill": "crafting",
+              "level": 40
+            },
+            {
+              "skill": "firemaking",
+              "level": 49
+            },
+            {
+              "skill": "magic",
+              "level": 37
+            },
+            {
+              "skill": "woodcutting",
+              "level": 30
+            },
+            {
+              "skill": "slayer",
+              "level": 32
+            },
+            {
+              "skill": "farming",
+              "level": 23
+            },
+            {
+              "skill": "construction",
+              "level": 16
+            }
+          ],
+          "quests": [
+            "Doric's Quest",
+            "The Knight's Sword",
+            "Recruitment Drive"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "falador-diary-hard",
+          "title": "Falador Diary Hard",
+          "why": "Hard Falador Achievement Diary.",
+          "wiki": "Falador Diary#Hard",
+          "icon": "Falador_shield_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 60
+            },
+            {
+              "skill": "strength",
+              "level": 37
+            },
+            {
+              "skill": "agility",
+              "level": 59
+            },
+            {
+              "skill": "smithing",
+              "level": 13
+            },
+            {
+              "skill": "defence",
+              "level": 50
+            },
+            {
+              "skill": "ranged",
+              "level": 19
+            },
+            {
+              "skill": "herblore",
+              "level": 52
+            },
+            {
+              "skill": "fishing",
+              "level": 53
+            },
+            {
+              "skill": "thieving",
+              "level": 58
+            },
+            {
+              "skill": "cooking",
+              "level": 53
+            },
+            {
+              "skill": "prayer",
+              "level": 70
+            },
+            {
+              "skill": "crafting",
+              "level": 40
+            },
+            {
+              "skill": "firemaking",
+              "level": 49
+            },
+            {
+              "skill": "magic",
+              "level": 37
+            },
+            {
+              "skill": "woodcutting",
+              "level": 71
+            },
+            {
+              "skill": "runecraft",
+              "level": 56
+            },
+            {
+              "skill": "slayer",
+              "level": 72
+            },
+            {
+              "skill": "farming",
+              "level": 45
+            },
+            {
+              "skill": "construction",
+              "level": 16
+            }
+          ],
+          "quests": [
+            "Doric's Quest",
+            "Grim Tales",
+            "Heroes' Quest",
+            "The Knight's Sword",
+            "The Slug Menace"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "falador-diary-elite",
+          "title": "Falador Diary Elite",
+          "why": "Elite Falador Achievement Diary.",
+          "wiki": "Falador Diary#Elite",
+          "icon": "Falador_shield_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 60
+            },
+            {
+              "skill": "strength",
+              "level": 37
+            },
+            {
+              "skill": "agility",
+              "level": 80
+            },
+            {
+              "skill": "smithing",
+              "level": 13
+            },
+            {
+              "skill": "defence",
+              "level": 50
+            },
+            {
+              "skill": "ranged",
+              "level": 19
+            },
+            {
+              "skill": "herblore",
+              "level": 81
+            },
+            {
+              "skill": "fishing",
+              "level": 53
+            },
+            {
+              "skill": "thieving",
+              "level": 58
+            },
+            {
+              "skill": "cooking",
+              "level": 53
+            },
+            {
+              "skill": "prayer",
+              "level": 70
+            },
+            {
+              "skill": "crafting",
+              "level": 40
+            },
+            {
+              "skill": "firemaking",
+              "level": 49
+            },
+            {
+              "skill": "magic",
+              "level": 37
+            },
+            {
+              "skill": "woodcutting",
+              "level": 75
+            },
+            {
+              "skill": "runecraft",
+              "level": 88
+            },
+            {
+              "skill": "slayer",
+              "level": 72
+            },
+            {
+              "skill": "farming",
+              "level": 91
+            },
+            {
+              "skill": "construction",
+              "level": 16
+            }
+          ],
+          "quests": [
+            "Doric's Quest",
+            "Grim Tales",
+            "Heroes' Quest",
+            "The Knight's Sword",
+            "The Slug Menace"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "fremennik-diary-easy",
+          "title": "Fremennik Diary Easy",
+          "why": "Easy Fremennik Achievement Diary.",
+          "wiki": "Fremennik Diary#Easy",
+          "icon": "Fremennik_sea_boots_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 20
+            },
+            {
+              "skill": "smithing",
+              "level": 20
+            },
+            {
+              "skill": "thieving",
+              "level": 5
+            },
+            {
+              "skill": "crafting",
+              "level": 23
+            },
+            {
+              "skill": "firemaking",
+              "level": 15
+            },
+            {
+              "skill": "woodcutting",
+              "level": 15
+            },
+            {
+              "skill": "hunter",
+              "level": 11
+            }
+          ],
+          "quests": [
+            "The Fremennik Trials"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "fremennik-diary-medium",
+          "title": "Fremennik Diary Medium",
+          "why": "Medium Fremennik Achievement Diary.",
+          "wiki": "Fremennik Diary#Medium",
+          "icon": "Fremennik_sea_boots_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 40
+            },
+            {
+              "skill": "agility",
+              "level": 35
+            },
+            {
+              "skill": "smithing",
+              "level": 50
+            },
+            {
+              "skill": "defence",
+              "level": 30
+            },
+            {
+              "skill": "thieving",
+              "level": 42
+            },
+            {
+              "skill": "crafting",
+              "level": 31
+            },
+            {
+              "skill": "firemaking",
+              "level": 40
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "slayer",
+              "level": 47
+            },
+            {
+              "skill": "construction",
+              "level": 37
+            },
+            {
+              "skill": "hunter",
+              "level": 35
+            }
+          ],
+          "quests": [
+            "Between a Rock...",
+            "Eagles' Peak",
+            "Horror from the Deep"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "fremennik-diary-hard",
+          "title": "Fremennik Diary Hard",
+          "why": "Hard Fremennik Achievement Diary.",
+          "wiki": "Fremennik Diary#Hard",
+          "icon": "Fremennik_sea_boots_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 70
+            },
+            {
+              "skill": "agility",
+              "level": 35
+            },
+            {
+              "skill": "smithing",
+              "level": 60
+            },
+            {
+              "skill": "defence",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 66
+            },
+            {
+              "skill": "fishing",
+              "level": 53
+            },
+            {
+              "skill": "thieving",
+              "level": 75
+            },
+            {
+              "skill": "cooking",
+              "level": 53
+            },
+            {
+              "skill": "crafting",
+              "level": 61
+            },
+            {
+              "skill": "firemaking",
+              "level": 49
+            },
+            {
+              "skill": "magic",
+              "level": 72
+            },
+            {
+              "skill": "woodcutting",
+              "level": 56
+            },
+            {
+              "skill": "slayer",
+              "level": 47
+            },
+            {
+              "skill": "construction",
+              "level": 37
+            },
+            {
+              "skill": "hunter",
+              "level": 55
+            }
+          ],
+          "quests": [
+            "Between a Rock...",
+            "Eadgar's Ruse",
+            "Eagles' Peak",
+            "Horror from the Deep",
+            "Lunar Diplomacy",
+            "Throne of Miscellania"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "fremennik-diary-elite",
+          "title": "Fremennik Diary Elite",
+          "why": "Elite Fremennik Achievement Diary.",
+          "wiki": "Fremennik Diary#Elite",
+          "icon": "Fremennik_sea_boots_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "hitpoints",
+              "level": 70
+            },
+            {
+              "skill": "mining",
+              "level": 70
+            },
+            {
+              "skill": "strength",
+              "level": 70
+            },
+            {
+              "skill": "agility",
+              "level": 80
+            },
+            {
+              "skill": "smithing",
+              "level": 60
+            },
+            {
+              "skill": "defence",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 66
+            },
+            {
+              "skill": "fishing",
+              "level": 53
+            },
+            {
+              "skill": "ranged",
+              "level": 70
+            },
+            {
+              "skill": "thieving",
+              "level": 75
+            },
+            {
+              "skill": "cooking",
+              "level": 53
+            },
+            {
+              "skill": "crafting",
+              "level": 80
+            },
+            {
+              "skill": "firemaking",
+              "level": 49
+            },
+            {
+              "skill": "magic",
+              "level": 72
+            },
+            {
+              "skill": "woodcutting",
+              "level": 56
+            },
+            {
+              "skill": "runecraft",
+              "level": 82
+            },
+            {
+              "skill": "slayer",
+              "level": 83
+            },
+            {
+              "skill": "construction",
+              "level": 37
+            },
+            {
+              "skill": "hunter",
+              "level": 55
+            }
+          ],
+          "quests": [
+            "Between a Rock...",
+            "Eadgar's Ruse",
+            "Eagles' Peak",
+            "Horror from the Deep",
+            "Lunar Diplomacy",
+            "Throne of Miscellania"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "kandarin-diary-easy",
+          "title": "Kandarin Diary Easy",
+          "why": "Easy Kandarin Achievement Diary.",
+          "wiki": "Kandarin Diary#Easy",
+          "icon": "Kandarin_headgear_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "agility",
+              "level": 20
+            },
+            {
+              "skill": "fishing",
+              "level": 16
+            },
+            {
+              "skill": "farming",
+              "level": 13
+            }
+          ],
+          "quests": [],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "kandarin-diary-medium",
+          "title": "Kandarin Diary Medium",
+          "why": "Medium Kandarin Achievement Diary.",
+          "wiki": "Kandarin Diary#Medium",
+          "icon": "Kandarin_headgear_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 30
+            },
+            {
+              "skill": "strength",
+              "level": 22
+            },
+            {
+              "skill": "agility",
+              "level": 36
+            },
+            {
+              "skill": "smithing",
+              "level": 30
+            },
+            {
+              "skill": "herblore",
+              "level": 48
+            },
+            {
+              "skill": "fishing",
+              "level": 46
+            },
+            {
+              "skill": "crafting",
+              "level": 31
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 47
+            },
+            {
+              "skill": "cooking",
+              "level": 43
+            },
+            {
+              "skill": "magic",
+              "level": 45
+            },
+            {
+              "skill": "fletching",
+              "level": 50
+            },
+            {
+              "skill": "woodcutting",
+              "level": 36
+            },
+            {
+              "skill": "farming",
+              "level": 26
+            }
+          ],
+          "quests": [
+            "Alfred Grimhand's Barcrawl",
+            "Waterfall Quest"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "kandarin-diary-hard",
+          "title": "Kandarin Diary Hard",
+          "why": "Hard Kandarin Achievement Diary.",
+          "wiki": "Kandarin Diary#Hard",
+          "icon": "Kandarin_headgear_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "attack",
+              "level": 20
+            },
+            {
+              "skill": "mining",
+              "level": 30
+            },
+            {
+              "skill": "strength",
+              "level": 50
+            },
+            {
+              "skill": "agility",
+              "level": 60
+            },
+            {
+              "skill": "smithing",
+              "level": 75
+            },
+            {
+              "skill": "defence",
+              "level": 70
+            },
+            {
+              "skill": "herblore",
+              "level": 48
+            },
+            {
+              "skill": "fishing",
+              "level": 70
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 53
+            },
+            {
+              "skill": "cooking",
+              "level": 43
+            },
+            {
+              "skill": "prayer",
+              "level": 70
+            },
+            {
+              "skill": "crafting",
+              "level": 31
+            },
+            {
+              "skill": "firemaking",
+              "level": 65
+            },
+            {
+              "skill": "magic",
+              "level": 56
+            },
+            {
+              "skill": "fletching",
+              "level": 70
+            },
+            {
+              "skill": "woodcutting",
+              "level": 60
+            },
+            {
+              "skill": "farming",
+              "level": 26
+            },
+            {
+              "skill": "construction",
+              "level": 50
+            }
+          ],
+          "quests": [
+            "Alfred Grimhand's Barcrawl"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "kandarin-diary-elite",
+          "title": "Kandarin Diary Elite",
+          "why": "Elite Kandarin Achievement Diary.",
+          "wiki": "Kandarin Diary#Elite",
+          "icon": "Kandarin_headgear_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "attack",
+              "level": 20
+            },
+            {
+              "skill": "mining",
+              "level": 60
+            },
+            {
+              "skill": "strength",
+              "level": 50
+            },
+            {
+              "skill": "agility",
+              "level": 60
+            },
+            {
+              "skill": "smithing",
+              "level": 90
+            },
+            {
+              "skill": "defence",
+              "level": 70
+            },
+            {
+              "skill": "herblore",
+              "level": 86
+            },
+            {
+              "skill": "fishing",
+              "level": 76
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 53
+            },
+            {
+              "skill": "cooking",
+              "level": 80
+            },
+            {
+              "skill": "prayer",
+              "level": 70
+            },
+            {
+              "skill": "crafting",
+              "level": 85
+            },
+            {
+              "skill": "firemaking",
+              "level": 85
+            },
+            {
+              "skill": "magic",
+              "level": 87
+            },
+            {
+              "skill": "fletching",
+              "level": 70
+            },
+            {
+              "skill": "woodcutting",
+              "level": 60
+            },
+            {
+              "skill": "farming",
+              "level": 79
+            },
+            {
+              "skill": "construction",
+              "level": 50
+            }
+          ],
+          "quests": [
+            "Alfred Grimhand's Barcrawl",
+            "Family Crest",
+            "Lunar Diplomacy"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "karamja-diary-easy",
+          "title": "Karamja Diary Easy",
+          "why": "Easy Karamja Achievement Diary.",
+          "wiki": "Karamja Diary#Easy",
+          "icon": "Karamja_gloves_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 40
+            },
+            {
+              "skill": "agility",
+              "level": 15
+            }
+          ],
+          "quests": [],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "karamja-diary-medium",
+          "title": "Karamja Diary Medium",
+          "why": "Medium Karamja Achievement Diary.",
+          "wiki": "Karamja Diary#Medium",
+          "icon": "Karamja_gloves_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 40
+            },
+            {
+              "skill": "agility",
+              "level": 32
+            },
+            {
+              "skill": "herblore",
+              "level": 3
+            },
+            {
+              "skill": "fishing",
+              "level": 65
+            },
+            {
+              "skill": "cooking",
+              "level": 16
+            },
+            {
+              "skill": "crafting",
+              "level": 20
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "farming",
+              "level": 27
+            },
+            {
+              "skill": "hunter",
+              "level": 41
+            }
+          ],
+          "quests": [
+            "The Grand Tree",
+            "Shilo Village"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "karamja-diary-hard",
+          "title": "Karamja Diary Hard",
+          "why": "Hard Karamja Achievement Diary.",
+          "wiki": "Karamja Diary#Hard",
+          "icon": "Karamja_gloves_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 52
+            },
+            {
+              "skill": "strength",
+              "level": 50
+            },
+            {
+              "skill": "agility",
+              "level": 53
+            },
+            {
+              "skill": "smithing",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 25
+            },
+            {
+              "skill": "fishing",
+              "level": 65
+            },
+            {
+              "skill": "ranged",
+              "level": 42
+            },
+            {
+              "skill": "thieving",
+              "level": 50
+            },
+            {
+              "skill": "cooking",
+              "level": 53
+            },
+            {
+              "skill": "crafting",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 59
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "runecraft",
+              "level": 44
+            },
+            {
+              "skill": "slayer",
+              "level": 50
+            },
+            {
+              "skill": "farming",
+              "level": 27
+            },
+            {
+              "skill": "hunter",
+              "level": 41
+            }
+          ],
+          "quests": [
+            "The Grand Tree",
+            "Tai Bwo Wannai Trio"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "karamja-diary-elite",
+          "title": "Karamja Diary Elite",
+          "why": "Elite Karamja Achievement Diary.",
+          "wiki": "Karamja Diary#Elite",
+          "icon": "Karamja_gloves_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 52
+            },
+            {
+              "skill": "strength",
+              "level": 50
+            },
+            {
+              "skill": "agility",
+              "level": 53
+            },
+            {
+              "skill": "smithing",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 87
+            },
+            {
+              "skill": "fishing",
+              "level": 65
+            },
+            {
+              "skill": "ranged",
+              "level": 42
+            },
+            {
+              "skill": "thieving",
+              "level": 50
+            },
+            {
+              "skill": "cooking",
+              "level": 53
+            },
+            {
+              "skill": "crafting",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 59
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "runecraft",
+              "level": 91
+            },
+            {
+              "skill": "slayer",
+              "level": 50
+            },
+            {
+              "skill": "farming",
+              "level": 72
+            },
+            {
+              "skill": "hunter",
+              "level": 41
+            }
+          ],
+          "quests": [
+            "The Grand Tree",
+            "Tai Bwo Wannai Trio"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "kourend-and-kebos-diary-easy",
+          "title": "Kourend & Kebos Diary Easy",
+          "why": "Easy Kourend & Kebos Achievement Diary.",
+          "wiki": "Kourend & Kebos Diary#Easy",
+          "icon": "Rada's_blessing_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "herblore",
+              "level": 12
+            },
+            {
+              "skill": "fishing",
+              "level": 20
+            },
+            {
+              "skill": "thieving",
+              "level": 25
+            },
+            {
+              "skill": "construction",
+              "level": 25
+            }
+          ],
+          "quests": [
+            "Druidic Ritual"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "kourend-and-kebos-diary-medium",
+          "title": "Kourend & Kebos Diary Medium",
+          "why": "Medium Kourend & Kebos Achievement Diary.",
+          "wiki": "Kourend & Kebos Diary#Medium",
+          "icon": "Rada's_blessing_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 42
+            },
+            {
+              "skill": "strength",
+              "level": 16
+            },
+            {
+              "skill": "agility",
+              "level": 49
+            },
+            {
+              "skill": "herblore",
+              "level": 12
+            },
+            {
+              "skill": "fishing",
+              "level": 43
+            },
+            {
+              "skill": "thieving",
+              "level": 25
+            },
+            {
+              "skill": "crafting",
+              "level": 31
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "farming",
+              "level": 45
+            },
+            {
+              "skill": "construction",
+              "level": 30
+            },
+            {
+              "skill": "hunter",
+              "level": 53
+            }
+          ],
+          "quests": [
+            "The Ascent of Arceuus",
+            "The Depths of Despair",
+            "The Forsaken Tower",
+            "The Queen of Thieves",
+            "Tale of the Righteous"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "kourend-and-kebos-diary-hard",
+          "title": "Kourend & Kebos Diary Hard",
+          "why": "Hard Kourend & Kebos Achievement Diary.",
+          "wiki": "Kourend & Kebos Diary#Hard",
+          "icon": "Rada's_blessing_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 65
+            },
+            {
+              "skill": "strength",
+              "level": 16
+            },
+            {
+              "skill": "agility",
+              "level": 49
+            },
+            {
+              "skill": "smithing",
+              "level": 70
+            },
+            {
+              "skill": "defence",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 31
+            },
+            {
+              "skill": "fishing",
+              "level": 43
+            },
+            {
+              "skill": "thieving",
+              "level": 49
+            },
+            {
+              "skill": "crafting",
+              "level": 61
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 66
+            },
+            {
+              "skill": "fletching",
+              "level": 25
+            },
+            {
+              "skill": "woodcutting",
+              "level": 60
+            },
+            {
+              "skill": "slayer",
+              "level": 62
+            },
+            {
+              "skill": "farming",
+              "level": 74
+            },
+            {
+              "skill": "construction",
+              "level": 30
+            },
+            {
+              "skill": "hunter",
+              "level": 53
+            }
+          ],
+          "quests": [
+            "The Ascent of Arceuus",
+            "The Depths of Despair",
+            "Dream Mentor",
+            "The Forsaken Tower",
+            "The Queen of Thieves",
+            "Tale of the Righteous"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "kourend-and-kebos-diary-elite",
+          "title": "Kourend & Kebos Diary Elite",
+          "why": "Elite Kourend & Kebos Achievement Diary.",
+          "wiki": "Kourend & Kebos Diary#Elite",
+          "icon": "Rada's_blessing_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 65
+            },
+            {
+              "skill": "strength",
+              "level": 16
+            },
+            {
+              "skill": "agility",
+              "level": 49
+            },
+            {
+              "skill": "smithing",
+              "level": 70
+            },
+            {
+              "skill": "defence",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 31
+            },
+            {
+              "skill": "fishing",
+              "level": 82
+            },
+            {
+              "skill": "thieving",
+              "level": 49
+            },
+            {
+              "skill": "cooking",
+              "level": 84
+            },
+            {
+              "skill": "crafting",
+              "level": 61
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 90
+            },
+            {
+              "skill": "fletching",
+              "level": 40
+            },
+            {
+              "skill": "woodcutting",
+              "level": 90
+            },
+            {
+              "skill": "runecraft",
+              "level": 77
+            },
+            {
+              "skill": "slayer",
+              "level": 95
+            },
+            {
+              "skill": "farming",
+              "level": 85
+            },
+            {
+              "skill": "construction",
+              "level": 30
+            },
+            {
+              "skill": "hunter",
+              "level": 53
+            }
+          ],
+          "quests": [
+            "The Ascent of Arceuus",
+            "The Depths of Despair",
+            "Dream Mentor",
+            "The Forsaken Tower",
+            "The Queen of Thieves",
+            "Tale of the Righteous"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "lumbridge-and-draynor-diary-easy",
+          "title": "Lumbridge & Draynor Diary Easy",
+          "why": "Easy Lumbridge & Draynor Achievement Diary.",
+          "wiki": "Lumbridge & Draynor Diary#Easy",
+          "icon": "Explorer's_ring_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "fishing",
+              "level": 15
+            },
+            {
+              "skill": "firemaking",
+              "level": 15
+            },
+            {
+              "skill": "woodcutting",
+              "level": 15
+            },
+            {
+              "skill": "runecraft",
+              "level": 5
+            },
+            {
+              "skill": "slayer",
+              "level": 7
+            }
+          ],
+          "quests": [
+            "Cook's Assistant",
+            "Rune Mysteries"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "lumbridge-and-draynor-diary-medium",
+          "title": "Lumbridge & Draynor Diary Medium",
+          "why": "Medium Lumbridge & Draynor Achievement Diary.",
+          "wiki": "Lumbridge & Draynor Diary#Medium",
+          "icon": "Explorer's_ring_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "strength",
+              "level": 19
+            },
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "agility",
+              "level": 20
+            },
+            {
+              "skill": "fishing",
+              "level": 30
+            },
+            {
+              "skill": "ranged",
+              "level": 50
+            },
+            {
+              "skill": "thieving",
+              "level": 38
+            },
+            {
+              "skill": "crafting",
+              "level": 38
+            },
+            {
+              "skill": "firemaking",
+              "level": 15
+            },
+            {
+              "skill": "magic",
+              "level": 31
+            },
+            {
+              "skill": "woodcutting",
+              "level": 36
+            },
+            {
+              "skill": "runecraft",
+              "level": 23
+            },
+            {
+              "skill": "slayer",
+              "level": 18
+            },
+            {
+              "skill": "hunter",
+              "level": 42
+            }
+          ],
+          "quests": [
+            "Animal Magnetism",
+            "Cook's Assistant",
+            "Rune Mysteries"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "lumbridge-and-draynor-diary-hard",
+          "title": "Lumbridge & Draynor Diary Hard",
+          "why": "Hard Lumbridge & Draynor Achievement Diary.",
+          "wiki": "Lumbridge & Draynor Diary#Hard",
+          "icon": "Explorer's_ring_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 50
+            },
+            {
+              "skill": "strength",
+              "level": 19
+            },
+            {
+              "skill": "agility",
+              "level": 46
+            },
+            {
+              "skill": "smithing",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 25
+            },
+            {
+              "skill": "fishing",
+              "level": 53
+            },
+            {
+              "skill": "ranged",
+              "level": 50
+            },
+            {
+              "skill": "thieving",
+              "level": 53
+            },
+            {
+              "skill": "cooking",
+              "level": 70
+            },
+            {
+              "skill": "prayer",
+              "level": 52
+            },
+            {
+              "skill": "crafting",
+              "level": 70
+            },
+            {
+              "skill": "firemaking",
+              "level": 65
+            },
+            {
+              "skill": "magic",
+              "level": 60
+            },
+            {
+              "skill": "fletching",
+              "level": 10
+            },
+            {
+              "skill": "woodcutting",
+              "level": 57
+            },
+            {
+              "skill": "runecraft",
+              "level": 59
+            },
+            {
+              "skill": "slayer",
+              "level": 18
+            },
+            {
+              "skill": "farming",
+              "level": 63
+            },
+            {
+              "skill": "hunter",
+              "level": 42
+            }
+          ],
+          "quests": [
+            "Animal Magnetism",
+            "Another Slice of H.A.M.",
+            "Recipe for Disaster",
+            "Rune Mysteries",
+            "Tears of Guthix"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "lumbridge-and-draynor-diary-elite",
+          "title": "Lumbridge & Draynor Diary Elite",
+          "why": "Elite Lumbridge & Draynor Achievement Diary.",
+          "wiki": "Lumbridge & Draynor Diary#Elite",
+          "icon": "Explorer's_ring_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "attack",
+              "level": 50
+            },
+            {
+              "skill": "hitpoints",
+              "level": 50
+            },
+            {
+              "skill": "mining",
+              "level": 72
+            },
+            {
+              "skill": "strength",
+              "level": 70
+            },
+            {
+              "skill": "agility",
+              "level": 70
+            },
+            {
+              "skill": "smithing",
+              "level": 88
+            },
+            {
+              "skill": "defence",
+              "level": 65
+            },
+            {
+              "skill": "herblore",
+              "level": 70
+            },
+            {
+              "skill": "fishing",
+              "level": 62
+            },
+            {
+              "skill": "ranged",
+              "level": 70
+            },
+            {
+              "skill": "thieving",
+              "level": 78
+            },
+            {
+              "skill": "cooking",
+              "level": 72
+            },
+            {
+              "skill": "prayer",
+              "level": 52
+            },
+            {
+              "skill": "crafting",
+              "level": 70
+            },
+            {
+              "skill": "firemaking",
+              "level": 75
+            },
+            {
+              "skill": "magic",
+              "level": 75
+            },
+            {
+              "skill": "fletching",
+              "level": 70
+            },
+            {
+              "skill": "woodcutting",
+              "level": 75
+            },
+            {
+              "skill": "runecraft",
+              "level": 76
+            },
+            {
+              "skill": "slayer",
+              "level": 74
+            },
+            {
+              "skill": "farming",
+              "level": 70
+            },
+            {
+              "skill": "construction",
+              "level": 70
+            },
+            {
+              "skill": "hunter",
+              "level": 70
+            },
+            {
+              "skill": "sailing",
+              "level": 65
+            }
+          ],
+          "quests": [],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "morytania-diary-easy",
+          "title": "Morytania Diary Easy",
+          "why": "Easy Morytania Achievement Diary.",
+          "wiki": "Morytania Diary#Easy",
+          "icon": "Morytania_legs_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "cooking",
+              "level": 12
+            },
+            {
+              "skill": "crafting",
+              "level": 15
+            },
+            {
+              "skill": "slayer",
+              "level": 15
+            },
+            {
+              "skill": "farming",
+              "level": 23
+            }
+          ],
+          "quests": [
+            "Nature Spirit"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "morytania-diary-medium",
+          "title": "Morytania Diary Medium",
+          "why": "Medium Morytania Achievement Diary.",
+          "wiki": "Morytania Diary#Medium",
+          "icon": "Morytania_legs_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "agility",
+              "level": 42
+            },
+            {
+              "skill": "smithing",
+              "level": 50
+            },
+            {
+              "skill": "herblore",
+              "level": 22
+            },
+            {
+              "skill": "fishing",
+              "level": 50
+            },
+            {
+              "skill": "cooking",
+              "level": 40
+            },
+            {
+              "skill": "prayer",
+              "level": 47
+            },
+            {
+              "skill": "crafting",
+              "level": 45
+            },
+            {
+              "skill": "magic",
+              "level": 7
+            },
+            {
+              "skill": "fletching",
+              "level": 5
+            },
+            {
+              "skill": "woodcutting",
+              "level": 45
+            },
+            {
+              "skill": "slayer",
+              "level": 42
+            },
+            {
+              "skill": "farming",
+              "level": 40
+            },
+            {
+              "skill": "hunter",
+              "level": 29
+            }
+          ],
+          "quests": [
+            "Cabin Fever",
+            "Dwarf Cannon",
+            "Ghosts Ahoy",
+            "Lair of Tarn Razorlor"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "morytania-diary-hard",
+          "title": "Morytania Diary Hard",
+          "why": "Hard Morytania Achievement Diary.",
+          "wiki": "Morytania Diary#Hard",
+          "icon": "Morytania_legs_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "attack",
+              "level": 20
+            },
+            {
+              "skill": "mining",
+              "level": 55
+            },
+            {
+              "skill": "agility",
+              "level": 71
+            },
+            {
+              "skill": "smithing",
+              "level": 50
+            },
+            {
+              "skill": "defence",
+              "level": 70
+            },
+            {
+              "skill": "herblore",
+              "level": 22
+            },
+            {
+              "skill": "fishing",
+              "level": 50
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 53
+            },
+            {
+              "skill": "cooking",
+              "level": 40
+            },
+            {
+              "skill": "prayer",
+              "level": 70
+            },
+            {
+              "skill": "crafting",
+              "level": 45
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 66
+            },
+            {
+              "skill": "fletching",
+              "level": 10
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "slayer",
+              "level": 58
+            },
+            {
+              "skill": "farming",
+              "level": 53
+            },
+            {
+              "skill": "construction",
+              "level": 50
+            },
+            {
+              "skill": "hunter",
+              "level": 29
+            }
+          ],
+          "quests": [
+            "Desert Treasure I",
+            "Dwarf Cannon",
+            "Ghosts Ahoy",
+            "In Aid of the Myreque",
+            "Lair of Tarn Razorlor"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "morytania-diary-elite",
+          "title": "Morytania Diary Elite",
+          "why": "Elite Morytania Achievement Diary.",
+          "wiki": "Morytania Diary#Elite",
+          "icon": "Morytania_legs_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "attack",
+              "level": 20
+            },
+            {
+              "skill": "mining",
+              "level": 60
+            },
+            {
+              "skill": "strength",
+              "level": 76
+            },
+            {
+              "skill": "agility",
+              "level": 71
+            },
+            {
+              "skill": "smithing",
+              "level": 50
+            },
+            {
+              "skill": "defence",
+              "level": 70
+            },
+            {
+              "skill": "herblore",
+              "level": 22
+            },
+            {
+              "skill": "fishing",
+              "level": 96
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 53
+            },
+            {
+              "skill": "cooking",
+              "level": 40
+            },
+            {
+              "skill": "prayer",
+              "level": 70
+            },
+            {
+              "skill": "crafting",
+              "level": 84
+            },
+            {
+              "skill": "firemaking",
+              "level": 80
+            },
+            {
+              "skill": "magic",
+              "level": 83
+            },
+            {
+              "skill": "fletching",
+              "level": 10
+            },
+            {
+              "skill": "woodcutting",
+              "level": 55
+            },
+            {
+              "skill": "slayer",
+              "level": 85
+            },
+            {
+              "skill": "farming",
+              "level": 53
+            },
+            {
+              "skill": "construction",
+              "level": 50
+            },
+            {
+              "skill": "hunter",
+              "level": 29
+            }
+          ],
+          "quests": [
+            "Desert Treasure I",
+            "Dwarf Cannon",
+            "Ghosts Ahoy",
+            "In Aid of the Myreque",
+            "Lair of Tarn Razorlor",
+            "Lunar Diplomacy",
+            "Shades of Mort'ton"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "varrock-diary-easy",
+          "title": "Varrock Diary Easy",
+          "why": "Easy Varrock Achievement Diary.",
+          "wiki": "Varrock Diary#Easy",
+          "icon": "Varrock_armour_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "agility",
+              "level": 13
+            },
+            {
+              "skill": "fishing",
+              "level": 20
+            },
+            {
+              "skill": "thieving",
+              "level": 5
+            },
+            {
+              "skill": "crafting",
+              "level": 8
+            },
+            {
+              "skill": "runecraft",
+              "level": 9
+            }
+          ],
+          "quests": [
+            "Rune Mysteries"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "varrock-diary-medium",
+          "title": "Varrock Diary Medium",
+          "why": "Medium Varrock Achievement Diary.",
+          "wiki": "Varrock Diary#Medium",
+          "icon": "Varrock_armour_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "agility",
+              "level": 30
+            },
+            {
+              "skill": "herblore",
+              "level": 10
+            },
+            {
+              "skill": "fishing",
+              "level": 20
+            },
+            {
+              "skill": "thieving",
+              "level": 25
+            },
+            {
+              "skill": "crafting",
+              "level": 36
+            },
+            {
+              "skill": "firemaking",
+              "level": 40
+            },
+            {
+              "skill": "magic",
+              "level": 25
+            },
+            {
+              "skill": "runecraft",
+              "level": 9
+            },
+            {
+              "skill": "farming",
+              "level": 30
+            }
+          ],
+          "quests": [
+            "The Dig Site",
+            "Enlightened Journey",
+            "Garden of Tranquillity",
+            "Gertrude's Cat",
+            "Rune Mysteries",
+            "A Soul's Bane",
+            "Tree Gnome Village"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "varrock-diary-hard",
+          "title": "Varrock Diary Hard",
+          "why": "Hard Varrock Achievement Diary.",
+          "wiki": "Varrock Diary#Hard",
+          "icon": "Varrock_armour_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "agility",
+              "level": 51
+            },
+            {
+              "skill": "herblore",
+              "level": 10
+            },
+            {
+              "skill": "smithing",
+              "level": 20
+            },
+            {
+              "skill": "fishing",
+              "level": 20
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 53
+            },
+            {
+              "skill": "prayer",
+              "level": 52
+            },
+            {
+              "skill": "crafting",
+              "level": 36
+            },
+            {
+              "skill": "firemaking",
+              "level": 60
+            },
+            {
+              "skill": "magic",
+              "level": 54
+            },
+            {
+              "skill": "fletching",
+              "level": 10
+            },
+            {
+              "skill": "woodcutting",
+              "level": 60
+            },
+            {
+              "skill": "runecraft",
+              "level": 9
+            },
+            {
+              "skill": "farming",
+              "level": 68
+            },
+            {
+              "skill": "construction",
+              "level": 50
+            },
+            {
+              "skill": "hunter",
+              "level": 66
+            }
+          ],
+          "quests": [
+            "Desert Treasure I",
+            "Enlightened Journey",
+            "Garden of Tranquillity",
+            "Gertrude's Cat",
+            "Rune Mysteries",
+            "A Soul's Bane",
+            "Tree Gnome Village"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "varrock-diary-elite",
+          "title": "Varrock Diary Elite",
+          "why": "Elite Varrock Achievement Diary.",
+          "wiki": "Varrock Diary#Elite",
+          "icon": "Varrock_armour_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 60
+            },
+            {
+              "skill": "agility",
+              "level": 51
+            },
+            {
+              "skill": "smithing",
+              "level": 89
+            },
+            {
+              "skill": "defence",
+              "level": 40
+            },
+            {
+              "skill": "herblore",
+              "level": 90
+            },
+            {
+              "skill": "fishing",
+              "level": 20
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 53
+            },
+            {
+              "skill": "cooking",
+              "level": 95
+            },
+            {
+              "skill": "prayer",
+              "level": 52
+            },
+            {
+              "skill": "crafting",
+              "level": 61
+            },
+            {
+              "skill": "firemaking",
+              "level": 60
+            },
+            {
+              "skill": "magic",
+              "level": 86
+            },
+            {
+              "skill": "fletching",
+              "level": 81
+            },
+            {
+              "skill": "woodcutting",
+              "level": 60
+            },
+            {
+              "skill": "runecraft",
+              "level": 78
+            },
+            {
+              "skill": "farming",
+              "level": 68
+            },
+            {
+              "skill": "construction",
+              "level": 50
+            },
+            {
+              "skill": "hunter",
+              "level": 66
+            }
+          ],
+          "quests": [
+            "Desert Treasure I",
+            "Dream Mentor",
+            "Enlightened Journey",
+            "Garden of Tranquillity",
+            "Gertrude's Cat",
+            "A Soul's Bane",
+            "Tree Gnome Village"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "western-provinces-diary-easy",
+          "title": "Western Provinces Diary Easy",
+          "why": "Easy Western Provinces Achievement Diary.",
+          "wiki": "Western Provinces Diary#Easy",
+          "icon": "Western_banner_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "ranged",
+              "level": 30
+            },
+            {
+              "skill": "cooking",
+              "level": 30
+            },
+            {
+              "skill": "fletching",
+              "level": 20
+            },
+            {
+              "skill": "hunter",
+              "level": 9
+            }
+          ],
+          "quests": [
+            "Big Chompy Bird Hunting",
+            "Rune Mysteries"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "western-provinces-diary-medium",
+          "title": "Western Provinces Diary Medium",
+          "why": "Medium Western Provinces Achievement Diary.",
+          "wiki": "Western Provinces Diary#Medium",
+          "icon": "Western_banner_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 40
+            },
+            {
+              "skill": "agility",
+              "level": 37
+            },
+            {
+              "skill": "smithing",
+              "level": 30
+            },
+            {
+              "skill": "herblore",
+              "level": 18
+            },
+            {
+              "skill": "fishing",
+              "level": 46
+            },
+            {
+              "skill": "ranged",
+              "level": 30
+            },
+            {
+              "skill": "cooking",
+              "level": 42
+            },
+            {
+              "skill": "crafting",
+              "level": 25
+            },
+            {
+              "skill": "firemaking",
+              "level": 35
+            },
+            {
+              "skill": "magic",
+              "level": 46
+            },
+            {
+              "skill": "fletching",
+              "level": 20
+            },
+            {
+              "skill": "woodcutting",
+              "level": 35
+            },
+            {
+              "skill": "construction",
+              "level": 5
+            },
+            {
+              "skill": "hunter",
+              "level": 31
+            }
+          ],
+          "quests": [
+            "Big Chompy Bird Hunting",
+            "Eagles' Peak",
+            "The Eyes of Glouphrie"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "western-provinces-diary-hard",
+          "title": "Western Provinces Diary Hard",
+          "why": "Hard Western Provinces Achievement Diary.",
+          "wiki": "Western Provinces Diary#Hard",
+          "icon": "Western_banner_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 70
+            },
+            {
+              "skill": "agility",
+              "level": 56
+            },
+            {
+              "skill": "smithing",
+              "level": 45
+            },
+            {
+              "skill": "herblore",
+              "level": 18
+            },
+            {
+              "skill": "fishing",
+              "level": 62
+            },
+            {
+              "skill": "ranged",
+              "level": 70
+            },
+            {
+              "skill": "thieving",
+              "level": 75
+            },
+            {
+              "skill": "cooking",
+              "level": 70
+            },
+            {
+              "skill": "crafting",
+              "level": 40
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 66
+            },
+            {
+              "skill": "fletching",
+              "level": 20
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "farming",
+              "level": 68
+            },
+            {
+              "skill": "construction",
+              "level": 65
+            },
+            {
+              "skill": "hunter",
+              "level": 69
+            }
+          ],
+          "quests": [
+            "Eagles' Peak",
+            "The Eyes of Glouphrie",
+            "Recipe for Disaster/Freeing King Awowogei",
+            "Swan Song"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "western-provinces-diary-elite",
+          "title": "Western Provinces Diary Elite",
+          "why": "Elite Western Provinces Achievement Diary.",
+          "wiki": "Western Provinces Diary#Elite",
+          "icon": "Western_banner_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "attack",
+              "level": 42
+            },
+            {
+              "skill": "hitpoints",
+              "level": 42
+            },
+            {
+              "skill": "mining",
+              "level": 70
+            },
+            {
+              "skill": "strength",
+              "level": 42
+            },
+            {
+              "skill": "agility",
+              "level": 85
+            },
+            {
+              "skill": "smithing",
+              "level": 45
+            },
+            {
+              "skill": "defence",
+              "level": 42
+            },
+            {
+              "skill": "herblore",
+              "level": 18
+            },
+            {
+              "skill": "fishing",
+              "level": 62
+            },
+            {
+              "skill": "ranged",
+              "level": 70
+            },
+            {
+              "skill": "thieving",
+              "level": 85
+            },
+            {
+              "skill": "cooking",
+              "level": 70
+            },
+            {
+              "skill": "prayer",
+              "level": 22
+            },
+            {
+              "skill": "crafting",
+              "level": 40
+            },
+            {
+              "skill": "firemaking",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 66
+            },
+            {
+              "skill": "fletching",
+              "level": 85
+            },
+            {
+              "skill": "woodcutting",
+              "level": 50
+            },
+            {
+              "skill": "slayer",
+              "level": 93
+            },
+            {
+              "skill": "farming",
+              "level": 75
+            },
+            {
+              "skill": "construction",
+              "level": 65
+            },
+            {
+              "skill": "hunter",
+              "level": 69
+            }
+          ],
+          "quests": [
+            "Eagles' Peak",
+            "The Eyes of Glouphrie",
+            "Recipe for Disaster/Freeing King Awowogei",
+            "Swan Song"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "wilderness-diary-easy",
+          "title": "Wilderness Diary Easy",
+          "why": "Easy Wilderness Achievement Diary.",
+          "wiki": "Wilderness Diary#Easy",
+          "icon": "Wilderness_sword_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 15
+            },
+            {
+              "skill": "agility",
+              "level": 15
+            },
+            {
+              "skill": "magic",
+              "level": 21
+            }
+          ],
+          "quests": [
+            "Enter the Abyss"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "wilderness-diary-medium",
+          "title": "Wilderness Diary Medium",
+          "why": "Medium Wilderness Achievement Diary.",
+          "wiki": "Wilderness Diary#Medium",
+          "icon": "Wilderness_sword_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 55
+            },
+            {
+              "skill": "agility",
+              "level": 52
+            },
+            {
+              "skill": "smithing",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 60
+            },
+            {
+              "skill": "woodcutting",
+              "level": 61
+            },
+            {
+              "skill": "slayer",
+              "level": 50
+            }
+          ],
+          "quests": [
+            "Enter the Abyss"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "wilderness-diary-hard",
+          "title": "Wilderness Diary Hard",
+          "why": "Hard Wilderness Achievement Diary.",
+          "wiki": "Wilderness Diary#Hard",
+          "icon": "Wilderness_sword_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 55
+            },
+            {
+              "skill": "agility",
+              "level": 64
+            },
+            {
+              "skill": "smithing",
+              "level": 75
+            },
+            {
+              "skill": "fishing",
+              "level": 53
+            },
+            {
+              "skill": "magic",
+              "level": 66
+            },
+            {
+              "skill": "woodcutting",
+              "level": 61
+            },
+            {
+              "skill": "slayer",
+              "level": 68
+            },
+            {
+              "skill": "hunter",
+              "level": 67
+            }
+          ],
+          "quests": [
+            "Death Plateau",
+            "Enter the Abyss",
+            "Mage Arena I"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        },
+        {
+          "id": "wilderness-diary-elite",
+          "title": "Wilderness Diary Elite",
+          "why": "Elite Wilderness Achievement Diary.",
+          "wiki": "Wilderness Diary#Elite",
+          "icon": "Wilderness_sword_1.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "mining",
+              "level": 85
+            },
+            {
+              "skill": "agility",
+              "level": 64
+            },
+            {
+              "skill": "smithing",
+              "level": 90
+            },
+            {
+              "skill": "herblore",
+              "level": 10
+            },
+            {
+              "skill": "fishing",
+              "level": 85
+            },
+            {
+              "skill": "ranged",
+              "level": 40
+            },
+            {
+              "skill": "thieving",
+              "level": 84
+            },
+            {
+              "skill": "cooking",
+              "level": 90
+            },
+            {
+              "skill": "firemaking",
+              "level": 75
+            },
+            {
+              "skill": "magic",
+              "level": 96
+            },
+            {
+              "skill": "fletching",
+              "level": 10
+            },
+            {
+              "skill": "woodcutting",
+              "level": 75
+            },
+            {
+              "skill": "slayer",
+              "level": 83
+            },
+            {
+              "skill": "hunter",
+              "level": 67
+            }
+          ],
+          "quests": [
+            "Death Plateau",
+            "Desert Treasure I",
+            "Enter the Abyss",
+            "Mage Arena I"
+          ],
+          "playLog": true,
+          "mark": "complete"
+        }
+      ]
+    },
+    {
+      "id": "combat",
+      "title": "Combat Achievements",
+      "why": "Reward tiers from Easy to Grandmaster.",
+      "icon": "Combat_achievements.png",
+      "items": [
+        {
+          "id": "ca-easy",
+          "title": "Combat Achievements Easy",
+          "why": "41 Easy Combat Achievement points.",
+          "wiki": "Combat Achievements/Strategies#Easy Tier",
+          "icon": "Combat_achievements.png",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "ca-medium",
+          "title": "Combat Achievements Medium",
+          "why": "169 Combat Achievement points for the Medium rewards.",
+          "wiki": "Combat Achievements/Strategies#Medium Tier",
+          "icon": "Combat_achievements.png",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "ca-hard",
+          "title": "Combat Achievements Hard",
+          "why": "436 Combat Achievement points for the Hard rewards.",
+          "wiki": "Combat Achievements/Strategies#Hard Tier",
+          "icon": "Combat_achievements.png",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "ca-elite",
+          "title": "Combat Achievements Elite",
+          "why": "1100 Combat Achievement points for the Elite rewards.",
+          "wiki": "Combat Achievements/Strategies#Elite Tier",
+          "icon": "Combat_achievements.png",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "ca-master",
+          "title": "Combat Achievements Master",
+          "why": "1965 Combat Achievement points for the Master rewards.",
+          "wiki": "Combat Achievements/Strategies#Master Tier",
+          "icon": "Combat_achievements.png",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "ca-grandmaster",
+          "title": "Combat Achievements Grandmaster",
+          "why": "Complete every Combat Achievement task.",
+          "wiki": "Combat Achievements/Strategies#Grandmaster Tier",
+          "icon": "Combat_achievements.png",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        }
+      ]
+    },
+    {
+      "id": "unlocks",
+      "title": "Unlocks",
+      "why": "Travel, spellbooks, house, and teleport jewellery.",
+      "icon": "Fairy_ring.png",
+      "items": [
+        {
+          "id": "unlock-ardougne-teleport",
+          "title": "Ardougne Teleport",
+          "why": "Unlocked by Plague City.",
+          "wiki": "Plague City",
+          "icon": "Ardougne_Teleport.png",
+          "quests": [
+            "Plague City"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-balloons",
+          "title": "Balloon transport",
+          "why": "Unlocked by Enlightened Journey.",
+          "wiki": "Enlightened Journey",
+          "icon": "Basket.png",
+          "quests": [
+            "Enlightened Journey"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-fairy-rings",
+          "title": "Fairy rings",
+          "why": "Start Fairytale II and get permission to use the fairy rings.",
+          "wiki": "Fairy ring",
+          "icon": "Fairy_ring.png",
+          "quests": [
+            "Fairytale I - Growing Pains",
+            "Lost City"
+          ],
+          "skills": [
+            {
+              "skill": "farming",
+              "level": 17
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-spirit-trees",
+          "title": "Spirit trees",
+          "why": "Unlocked by Tree Gnome Village.",
+          "wiki": "Spirit tree",
+          "icon": "Spirit_tree.png",
+          "quests": [
+            "Tree Gnome Village"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-gliders",
+          "title": "Gnome gliders",
+          "why": "Unlocked by The Grand Tree.",
+          "wiki": "Gnome glider",
+          "icon": "Gnome_glider.png",
+          "quests": [
+            "The Grand Tree"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-ectophial",
+          "title": "Ectophial",
+          "why": "Unlocked by Ghosts Ahoy.",
+          "wiki": "Ectophial",
+          "icon": "Ectophial.png",
+          "quests": [
+            "Ghosts Ahoy"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-quetzal",
+          "title": "Quetzal transport",
+          "why": "Unlocked by Twilight's Promise.",
+          "wiki": "Quetzal",
+          "icon": "Quetzal.png",
+          "quests": [
+            "Twilight's Promise"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-ancient",
+          "title": "Ancient Magicks",
+          "why": "Unlocked by Desert Treasure I.",
+          "wiki": "Ancient Magicks",
+          "icon": "Ancient_magicks_tablet.png",
+          "quests": [
+            "Desert Treasure I"
+          ],
+          "skills": [
+            {
+              "skill": "magic",
+              "level": 50
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-lunar",
+          "title": "Lunar spellbook",
+          "why": "Unlocked by Lunar Diplomacy.",
+          "wiki": "Lunar spellbook",
+          "icon": "Lunar_spellbook.png",
+          "quests": [
+            "Lunar Diplomacy"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-arceuus",
+          "title": "Arceuus spellbook",
+          "why": "Speak to Tyss. A Kingdom Divided unlocks the full spellbook.",
+          "wiki": "Arceuus spellbook",
+          "icon": "Arceuus_spellbook.png",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-poh",
+          "title": "Player-owned house",
+          "why": "Buy a house, or finish Daddy's Home.",
+          "wiki": "Player-owned house",
+          "icon": "Teleport_to_House.png",
+          "members": true,
+          "playLog": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-portal-chamber",
+          "title": "Portal chamber",
+          "why": "A player-owned house room for teleport portals.",
+          "wiki": "Portal chamber",
+          "icon": "Portal_chamber_icon.png",
+          "skills": [
+            {
+              "skill": "construction",
+              "level": 50
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-portal-nexus",
+          "title": "Portal nexus",
+          "why": "A player-owned house nexus for many teleports.",
+          "wiki": "Portal nexus",
+          "icon": "Portal_nexus.png",
+          "skills": [
+            {
+              "skill": "construction",
+              "level": 72
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-glory",
+          "title": "Amulet of glory",
+          "why": "Dragonstone amulet with Edgeville, Karamja, Draynor, and Al Kharid teleports.",
+          "wiki": "Amulet of glory",
+          "icon": "Amulet_of_glory.png",
+          "skills": [
+            {
+              "skill": "crafting",
+              "level": 80
+            },
+            {
+              "skill": "magic",
+              "level": 68
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-skills-necklace",
+          "title": "Skills necklace",
+          "why": "Teleports to the Fishing, Mining, Crafting, Cooks', Woodcutting, and Farming Guilds.",
+          "wiki": "Skills necklace",
+          "icon": "Skills_necklace.png",
+          "skills": [
+            {
+              "skill": "crafting",
+              "level": 72
+            },
+            {
+              "skill": "magic",
+              "level": 68
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-combat-bracelet",
+          "title": "Combat bracelet",
+          "why": "Teleports to the Warriors', Champions', and Ranging Guilds, and Edgeville Monastery.",
+          "wiki": "Combat bracelet",
+          "icon": "Combat_bracelet.png",
+          "skills": [
+            {
+              "skill": "crafting",
+              "level": 74
+            },
+            {
+              "skill": "magic",
+              "level": 68
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-dueling",
+          "title": "Ring of dueling",
+          "why": "Teleports to Emir's Arena, Castle Wars, Ferox Enclave, and Fortis Colosseum.",
+          "wiki": "Ring of dueling",
+          "icon": "Ring_of_dueling(8).png",
+          "skills": [
+            {
+              "skill": "crafting",
+              "level": 55
+            },
+            {
+              "skill": "magic",
+              "level": 27
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "unlock-games",
+          "title": "Games necklace",
+          "why": "Teleports to several minigames, including Burthorpe and Wintertodt.",
+          "wiki": "Games necklace",
+          "icon": "Games_necklace(8).png",
+          "skills": [
+            {
+              "skill": "crafting",
+              "level": 50
+            },
+            {
+              "skill": "magic",
+              "level": 7
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "quests": [],
+          "mark": "complete"
+        }
+      ]
+    },
+    {
+      "id": "minigames",
+      "title": "Minigames",
+      "why": "One-time unlocks and repeatable activities.",
+      "icon": "Attacker_icon.png",
+      "items": [
+        {
+          "id": "mini-ba",
+          "title": "Barbarian Assault",
+          "why": "Team combat minigame. One full game is needed for the Kandarin Hard Diary.",
+          "wiki": "Barbarian Assault",
+          "icon": "Attacker_icon.png",
+          "hiscore": null,
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "mini-pest",
+          "title": "Pest Control",
+          "why": "Repeatable combat minigame for Void Knight equipment.",
+          "wiki": "Pest Control",
+          "icon": "Pest_Control.png",
+          "hiscore": null,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-gotr",
+          "title": "Guardians of the Rift",
+          "why": "Repeatable Runecrafting minigame.",
+          "wiki": "Guardians of the Rift",
+          "icon": "Guardians_of_the_Rift.png",
+          "hiscore": "Rifts closed",
+          "skills": [
+            {
+              "skill": "runecraft",
+              "level": 27
+            }
+          ],
+          "members": true,
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-wintertodt",
+          "title": "Wintertodt",
+          "why": "Repeatable Firemaking boss.",
+          "wiki": "Wintertodt",
+          "icon": "Wintertodt_icon.png",
+          "hiscore": "Wintertodt",
+          "skills": [
+            {
+              "skill": "firemaking",
+              "level": 50
+            }
+          ],
+          "members": true,
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-tempoross",
+          "title": "Tempoross",
+          "why": "Repeatable Fishing boss.",
+          "wiki": "Tempoross",
+          "icon": "Tempoross.png",
+          "hiscore": "Tempoross",
+          "skills": [
+            {
+              "skill": "fishing",
+              "level": 35
+            }
+          ],
+          "members": true,
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-mahogany",
+          "title": "Mahogany Homes",
+          "why": "Repeatable Construction contracts.",
+          "wiki": "Mahogany Homes",
+          "icon": "Mahogany_Homes_logo.png",
+          "skills": [
+            {
+              "skill": "construction",
+              "level": 1
+            }
+          ],
+          "members": true,
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-nmz",
+          "title": "Nightmare Zone",
+          "why": "Repeatable combat dreams against quest bosses.",
+          "wiki": "Nightmare Zone",
+          "icon": "Nightmare_Zone.png",
+          "quests": [
+            "Lost City",
+            "Tree Gnome Village",
+            "Fight Arena",
+            "The Grand Tree",
+            "Witch's House"
+          ],
+          "members": true,
+          "skills": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-mage-arena",
+          "title": "Mage Arena",
+          "why": "Defeat Kolodion to unlock the god spells.",
+          "wiki": "Mage Arena",
+          "icon": "The_Mage_Arena.png",
+          "skills": [
+            {
+              "skill": "magic",
+              "level": 60
+            }
+          ],
+          "playLog": true,
+          "members": true,
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "mini-fight-cave",
+          "title": "TzHaar Fight Cave",
+          "why": "Solo waves ending with TzTok-Jad and the Fire cape.",
+          "wiki": "TzHaar Fight Cave",
+          "icon": "Fire_cape.png",
+          "hiscore": "TzTok-Jad",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "mini-inferno",
+          "title": "Inferno",
+          "why": "Solo waves ending with TzKal-Zuk and the Infernal cape.",
+          "wiki": "Inferno",
+          "icon": "Infernal_cape.png",
+          "hiscore": "TzKal-Zuk",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "mini-soul-wars",
+          "title": "Soul Wars",
+          "why": "Repeatable team minigame.",
+          "wiki": "Soul Wars",
+          "icon": "Soul_Wars_artwork.png",
+          "hiscore": "Soul Wars Zeal",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-lms",
+          "title": "Last Man Standing",
+          "why": "Free-to-play survival minigame.",
+          "wiki": "Last Man Standing",
+          "icon": "Last_Man_Standing.png",
+          "hiscore": "LMS - Rank",
+          "members": false,
+          "skills": [],
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-colosseum",
+          "title": "Fortis Colosseum",
+          "why": "Wave combat ending with Sol Heredit.",
+          "wiki": "Fortis Colosseum",
+          "icon": "Dizana's_quiver.png",
+          "hiscore": "Colosseum Glory",
+          "quests": [
+            "Children of the Sun"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "mini-gauntlet",
+          "title": "The Gauntlet",
+          "why": "Preparation dungeon ending with the Crystalline Hunllef.",
+          "wiki": "The Gauntlet",
+          "icon": "Gauntlet_cape.png",
+          "hiscore": "The Gauntlet",
+          "quests": [
+            "Song of the Elves"
+          ],
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "mark": "complete"
+        },
+        {
+          "id": "mini-tithe",
+          "title": "Tithe Farm",
+          "why": "Repeatable Farming minigame.",
+          "wiki": "Tithe Farm",
+          "icon": "Tithe_Farm.png",
+          "skills": [
+            {
+              "skill": "farming",
+              "level": 34
+            }
+          ],
+          "members": true,
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-hallowed",
+          "title": "Hallowed Sepulchre",
+          "why": "Repeatable Agility minigame.",
+          "wiki": "Hallowed Sepulchre",
+          "icon": "Hallowed_Sepulchre_icon.png",
+          "skills": [
+            {
+              "skill": "agility",
+              "level": 52
+            }
+          ],
+          "quests": [
+            "Sins of the Father"
+          ],
+          "members": true,
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-mixology",
+          "title": "Mastering Mixology",
+          "why": "Repeatable Herblore minigame.",
+          "wiki": "Mastering Mixology",
+          "icon": "Mastering_Mixology_logo.png",
+          "skills": [
+            {
+              "skill": "herblore",
+              "level": 60
+            }
+          ],
+          "members": true,
+          "quests": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-giants-foundry",
+          "title": "Giants' Foundry",
+          "why": "Repeatable Smithing minigame.",
+          "wiki": "Giants' Foundry",
+          "icon": "Giants'_Foundry.png",
+          "skills": [
+            {
+              "skill": "smithing",
+              "level": 15
+            }
+          ],
+          "quests": [
+            "Sleeping Giants"
+          ],
+          "members": true,
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-zalcano",
+          "title": "Zalcano",
+          "why": "Repeatable skilling boss in Prifddinas.",
+          "wiki": "Zalcano",
+          "icon": "Zalcano.png",
+          "hiscore": "Zalcano",
+          "quests": [
+            "Song of the Elves"
+          ],
+          "members": true,
+          "skills": [],
+          "playLog": false,
+          "mark": "complete"
+        },
+        {
+          "id": "mini-tears",
+          "title": "Tears of Guthix",
+          "why": "Weekly minigame for the lowest skill.",
+          "wiki": "Tears of Guthix",
+          "icon": "Tears_of_Guthix.png",
+          "quests": [
+            "Tears of Guthix"
+          ],
+          "members": true,
+          "skills": [],
+          "playLog": false,
+          "mark": "complete"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "why": "First kills, with hiscores kill counts when synced.",
+      "icon": "Skull.png",
+      "items": [
+        {
+          "id": "boss-brutus",
+          "title": "Brutus",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Brutus/Strategies",
+          "icon": "Brutus (Christmas).png",
+          "members": false,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Brutus",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-obor",
+          "title": "Obor",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Obor#Strategy",
+          "icon": "Obor.png",
+          "members": false,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Obor",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-bryophyta",
+          "title": "Bryophyta",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Bryophyta#Strategy",
+          "icon": "Bryophyta.png",
+          "members": false,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Bryophyta",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-scurrius",
+          "title": "Scurrius",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Scurrius/Strategies",
+          "icon": "Scurrius.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Scurrius",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-barrows",
+          "title": "Barrows",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Barrows/Strategies",
+          "icon": "Ahrim the Blighted.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Priest in Peril"
+          ],
+          "hiscore": "Barrows Chests",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-giant-mole",
+          "title": "Giant Mole",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Giant Mole/Strategies",
+          "icon": "Giant Mole (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Giant Mole",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-deranged-archaeologist",
+          "title": "Deranged Archaeologist",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Deranged archaeologist/Strategies",
+          "icon": "Deranged archaeologist.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Bone Voyage"
+          ],
+          "hiscore": "Deranged Archaeologist",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-dagannoth-rex",
+          "title": "Dagannoth Rex",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Dagannoth Kings/Strategies",
+          "icon": "Dagannoth Rex.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Dagannoth Rex",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-dagannoth-prime",
+          "title": "Dagannoth Prime",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Dagannoth Kings/Strategies",
+          "icon": "Dagannoth Prime.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Dagannoth Prime",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-dagannoth-supreme",
+          "title": "Dagannoth Supreme",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Dagannoth Kings/Strategies",
+          "icon": "Dagannoth Supreme.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Dagannoth Supreme",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-sarachnis",
+          "title": "Sarachnis",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Sarachnis/Strategies",
+          "icon": "Sarachnis.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Sarachnis",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-king-black-dragon",
+          "title": "King Black Dragon",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "King Black Dragon/Strategies",
+          "icon": "King Black Dragon (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "King Black Dragon",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-kalphite-queen",
+          "title": "Kalphite Queen",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Kalphite Queen/Strategies",
+          "icon": "Kalphite Queen.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Kalphite Queen",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-chaos-fanatic",
+          "title": "Chaos Fanatic",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Chaos Fanatic/Strategies",
+          "icon": "Chaos Fanatic.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Chaos Fanatic",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-crazy-archaeologist",
+          "title": "Crazy Archaeologist",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Crazy archaeologist/Strategies",
+          "icon": "Crazy archaeologist.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Crazy Archaeologist",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-scorpia",
+          "title": "Scorpia",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Scorpia/Strategies",
+          "icon": "Scorpia.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Scorpia",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-chaos-elemental",
+          "title": "Chaos Elemental",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Chaos Elemental/Strategies",
+          "icon": "Chaos Elemental.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Chaos Elemental",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-artio",
+          "title": "Artio",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Artio/Strategies",
+          "icon": "Artio (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Artio",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-callisto",
+          "title": "Callisto",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Callisto/Strategies",
+          "icon": "Callisto (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Callisto",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-spindel",
+          "title": "Spindel",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Spindel/Strategies",
+          "icon": "Spindel.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Spindel",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-venenatis",
+          "title": "Venenatis",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Venenatis/Strategies",
+          "icon": "Venenatis.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Venenatis",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-calvar-ion",
+          "title": "Calvar'ion",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Calvar'ion/Strategies",
+          "icon": "Calvar'ion.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Calvar'ion",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-vet-ion",
+          "title": "Vet'ion",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Vet'ion/Strategies",
+          "icon": "Vet'ion.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Vet'ion",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-kree-arra",
+          "title": "Kree'arra",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Kree'arra/Strategies",
+          "icon": "Kree'arra.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "ranged",
+              "level": 70
+            }
+          ],
+          "quests": [],
+          "hiscore": "Kree'Arra",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-commander-zilyana",
+          "title": "Commander Zilyana",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Commander Zilyana/Strategies",
+          "icon": "Commander Zilyana.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "agility",
+              "level": 70
+            }
+          ],
+          "quests": [],
+          "hiscore": "Commander Zilyana",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-general-graardor",
+          "title": "General Graardor",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "General Graardor/Strategies",
+          "icon": "General Graardor.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "strength",
+              "level": 70
+            }
+          ],
+          "quests": [],
+          "hiscore": "General Graardor",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-k-ril-tsutsaroth",
+          "title": "K'ril Tsutsaroth",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "K'ril Tsutsaroth/Strategies",
+          "icon": "K'ril Tsutsaroth.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "hitpoints",
+              "level": 70
+            }
+          ],
+          "quests": [],
+          "hiscore": "K'ril Tsutsaroth",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-the-hueycoatl",
+          "title": "The Hueycoatl",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "The Hueycoatl/Strategies",
+          "icon": "The Hueycoatl.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Children of the Sun"
+          ],
+          "hiscore": "The Hueycoatl",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-corporeal-beast",
+          "title": "Corporeal Beast",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Corporeal Beast/Strategies",
+          "icon": "Corporeal Beast (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Corporeal Beast",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-nex",
+          "title": "Nex",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Nex/Strategies",
+          "icon": "Nex.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "The Frozen Door"
+          ],
+          "hiscore": "Nex",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-zulrah",
+          "title": "Zulrah",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Zulrah/Strategies",
+          "icon": "Zulrah (serpentine, Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Regicide"
+          ],
+          "hiscore": "Zulrah",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-vorkath",
+          "title": "Vorkath",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Vorkath/Strategies",
+          "icon": "Vorkath (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Dragon Slayer II"
+          ],
+          "hiscore": "Vorkath",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-phantom-muspah",
+          "title": "Phantom Muspah",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Phantom Muspah/Strategies",
+          "icon": "Phantom Muspah (ranged).png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Secrets of the North"
+          ],
+          "hiscore": "Phantom Muspah",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-the-nightmare",
+          "title": "The Nightmare",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "The Nightmare/Strategies",
+          "icon": "The Nightmare (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Priest in Peril"
+          ],
+          "hiscore": "Nightmare",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-phosani-s-nightmare",
+          "title": "Phosani's Nightmare",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Phosani's Nightmare/Strategies",
+          "icon": "The Nightmare (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Priest in Peril"
+          ],
+          "hiscore": "Phosani's Nightmare",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-duke-sucellus",
+          "title": "Duke Sucellus",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Duke Sucellus/Strategies",
+          "icon": "Duke Sucellus.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Desert Treasure II - The Fallen Empire"
+          ],
+          "hiscore": "Duke Sucellus",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-the-leviathan",
+          "title": "The Leviathan",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "The Leviathan/Strategies",
+          "icon": "The Leviathan.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Desert Treasure II - The Fallen Empire"
+          ],
+          "hiscore": "The Leviathan",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-the-whisperer",
+          "title": "The Whisperer",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "The Whisperer/Strategies",
+          "icon": "The Whisperer.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Desert Treasure II - The Fallen Empire"
+          ],
+          "hiscore": "The Whisperer",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-vardorvis",
+          "title": "Vardorvis",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Vardorvis/Strategies",
+          "icon": "Vardorvis.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Desert Treasure II - The Fallen Empire"
+          ],
+          "hiscore": "Vardorvis",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-amoxliatl",
+          "title": "Amoxliatl",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Amoxliatl/Strategies",
+          "icon": "Amoxliatl.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "The Heart of Darkness"
+          ],
+          "hiscore": "Amoxliatl",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-royal-titans",
+          "title": "Royal Titans",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Royal Titans/Strategies",
+          "icon": "Branda the Fire Queen.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "The Royal Titans",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-doom-of-mokhaiotl",
+          "title": "Doom of Mokhaiotl",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Doom of Mokhaiotl/Strategies",
+          "icon": "Doom of Mokhaiotl (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "The Final Dawn"
+          ],
+          "hiscore": "Doom of Mokhaiotl",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-mad-angel",
+          "title": "Mad Angel",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Mad Angel/Strategies",
+          "icon": "Mad Angel.webp",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Fallen From Grace"
+          ],
+          "hiscore": "Mad Angel",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-maggot-king",
+          "title": "Maggot King",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Maggot King/Strategies",
+          "icon": "Maggot King.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "The Blood Moon Rises"
+          ],
+          "hiscore": "Maggot King",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-yama",
+          "title": "Yama",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Yama/Strategies",
+          "icon": "Yama (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "A Kingdom Divided"
+          ],
+          "hiscore": "Yama",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-the-mimic",
+          "title": "The Mimic",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "The Mimic/Strategies",
+          "icon": "The Mimic.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Mimic",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-hespori",
+          "title": "Hespori",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Hespori/Strategies",
+          "icon": "Hespori.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "farming",
+              "level": 65
+            }
+          ],
+          "quests": [],
+          "hiscore": "Hespori",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-skotizo",
+          "title": "Skotizo",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Skotizo/Strategies",
+          "icon": "Skotizo.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Skotizo",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-shellbane-gryphon",
+          "title": "Shellbane gryphon",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Shellbane gryphon/Strategies",
+          "icon": "Shellbane gryphon (Christmas).png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "slayer",
+              "level": 51
+            }
+          ],
+          "quests": [
+            "Troubled Tortugans"
+          ],
+          "hiscore": "Shellbane Gryphon",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-grotesque-guardians",
+          "title": "Grotesque Guardians",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Grotesque Guardians/Strategies",
+          "icon": "Dusk.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "slayer",
+              "level": 75
+            }
+          ],
+          "quests": [
+            "Priest in Peril"
+          ],
+          "hiscore": "Grotesque Guardians",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-abyssal-sire",
+          "title": "Abyssal Sire",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Abyssal Sire/Strategies",
+          "icon": "Abyssal Sire (phase 1).png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "slayer",
+              "level": 85
+            }
+          ],
+          "quests": [],
+          "hiscore": "Abyssal Sire",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-kraken",
+          "title": "Kraken",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Kraken/Strategies",
+          "icon": "Kraken (Christmas).png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "slayer",
+              "level": 87
+            }
+          ],
+          "quests": [],
+          "hiscore": "Kraken",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-cerberus",
+          "title": "Cerberus",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Cerberus/Strategies",
+          "icon": "Cerberus (Christmas).png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "slayer",
+              "level": 91
+            }
+          ],
+          "quests": [],
+          "hiscore": "Cerberus",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-araxxor",
+          "title": "Araxxor",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Araxxor/Strategies",
+          "icon": "Araxxor.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "slayer",
+              "level": 92
+            }
+          ],
+          "quests": [
+            "Priest in Peril"
+          ],
+          "hiscore": "Araxxor",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-thermonuclear-smoke-devil",
+          "title": "Thermonuclear smoke devil",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Thermonuclear smoke devil/Strategies",
+          "icon": "Thermonuclear smoke devil.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "slayer",
+              "level": 93
+            }
+          ],
+          "quests": [],
+          "hiscore": "Thermonuclear Smoke Devil",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-alchemical-hydra",
+          "title": "Alchemical Hydra",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Alchemical Hydra/Strategies",
+          "icon": "Alchemical Hydra (serpentine).png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "slayer",
+              "level": 95
+            }
+          ],
+          "quests": [],
+          "hiscore": "Alchemical Hydra",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-crystalline-hunllef",
+          "title": "Crystalline Hunllef",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "The Gauntlet/Strategies",
+          "icon": "Crystalline Hunllef.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Song of the Elves"
+          ],
+          "hiscore": "The Gauntlet",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-corrupted-hunllef",
+          "title": "Corrupted Hunllef",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "The Gauntlet/Strategies",
+          "icon": "Corrupted Hunllef.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Song of the Elves"
+          ],
+          "hiscore": "The Corrupted Gauntlet",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-tztok-jad",
+          "title": "TzTok-Jad",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "TzHaar Fight Cave/Strategies",
+          "icon": "TzTok-Jad (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "TzTok-Jad",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-tzkal-zuk",
+          "title": "TzKal-Zuk",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Inferno/Strategies",
+          "icon": "TzKal-Zuk (Christmas).png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "TzKal-Zuk",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-sol-heredit",
+          "title": "Sol Heredit",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Fortis Colosseum/Strategies",
+          "icon": "Sol Heredit.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Children of the Sun"
+          ],
+          "hiscore": "Sol Heredit",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-chambers-of-xeric",
+          "title": "Chambers of Xeric",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Chambers of Xeric/Strategies",
+          "icon": "Great Olm.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Chambers of Xeric",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-chambers-of-xeric-challenge-mode",
+          "title": "Chambers of Xeric Challenge Mode",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Chambers of Xeric/Challenge Mode/Strategies",
+          "icon": "Great Olm.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Chambers of Xeric: Challenge Mode",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-theatre-of-blood",
+          "title": "Theatre of Blood",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Theatre of Blood/Strategies",
+          "icon": "Verzik Vitur.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Theatre of Blood",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-theatre-of-blood-hard-mode",
+          "title": "Theatre of Blood Hard Mode",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Theatre of Blood/Strategies",
+          "icon": "Verzik Vitur.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "Theatre of Blood: Hard Mode",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-tombs-of-amascut",
+          "title": "Tombs of Amascut",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Tombs of Amascut/Strategies",
+          "icon": "Tumeken's Warden.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Beneath Cursed Sands"
+          ],
+          "hiscore": "Tombs of Amascut",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-tombs-of-amascut-expert-mode",
+          "title": "Tombs of Amascut Expert Mode",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Tombs of Amascut/Strategies",
+          "icon": "Tumeken's Warden.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Beneath Cursed Sands"
+          ],
+          "hiscore": "Tombs of Amascut: Expert Mode",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-the-fractured-archive",
+          "title": "The Fractured Archive",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "The Fractured Archive/Strategies",
+          "icon": "Archive Guardian.png",
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "hiscore": "The Fractured Archive",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-lunar-chest",
+          "title": "Lunar Chest",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Moons of Peril/Strategies",
+          "icon": "Eclipse Moon.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Perilous Moons"
+          ],
+          "hiscore": "Lunar Chests",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-tempoross",
+          "title": "Tempoross",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Tempoross/Strategies",
+          "icon": "Tempoross.png",
+          "members": true,
+          "skills": [
+            {
+              "skill": "fishing",
+              "level": 35
+            }
+          ],
+          "quests": [],
+          "hiscore": "Tempoross",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-wintertodt",
+          "title": "Wintertodt",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Wintertodt/Strategies",
+          "icon": "Howling Snow Storm.gif",
+          "members": true,
+          "skills": [
+            {
+              "skill": "firemaking",
+              "level": 50
+            }
+          ],
+          "quests": [],
+          "hiscore": "Wintertodt",
+          "playLog": true,
+          "mark": "defeated"
+        },
+        {
+          "id": "boss-zalcano",
+          "title": "Zalcano",
+          "why": "First kill, tracked with hiscores kill count when the account has one.",
+          "wiki": "Zalcano/Strategies",
+          "icon": "Zalcano.png",
+          "members": true,
+          "skills": [],
+          "quests": [
+            "Song of the Elves"
+          ],
+          "hiscore": "Zalcano",
+          "playLog": true,
+          "mark": "defeated"
+        }
+      ]
+    },
+    {
+      "id": "clues",
+      "title": "Clues",
+      "why": "Treasure Trail tiers. Add a tier to the Play Log if you want it there.",
+      "icon": "Clue_scroll.png",
+      "items": [
+        {
+          "id": "clue-beginner",
+          "title": "Beginner clue scroll",
+          "why": "Complete a beginner Treasure Trail.",
+          "wiki": "Treasure Trails/Full guide/Beginner",
+          "icon": "Clue_scroll_(beginner).png",
+          "members": false,
+          "hiscore": "Clue Scrolls (beginner)",
+          "playLog": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "clue-easy",
+          "title": "Easy clue scroll",
+          "why": "Complete an easy Treasure Trail.",
+          "wiki": "Treasure Trails/Full guide/Easy",
+          "icon": "Clue_scroll_(easy).png",
+          "hiscore": "Clue Scrolls (easy)",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "clue-medium",
+          "title": "Medium clue scroll",
+          "why": "Complete a medium Treasure Trail.",
+          "wiki": "Treasure Trails/Full guide/Medium",
+          "icon": "Clue_scroll_(medium).png",
+          "hiscore": "Clue Scrolls (medium)",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "clue-hard",
+          "title": "Hard clue scroll",
+          "why": "Complete a hard Treasure Trail.",
+          "wiki": "Treasure Trails/Full guide/Hard",
+          "icon": "Clue_scroll_(hard).png",
+          "hiscore": "Clue Scrolls (hard)",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "clue-elite",
+          "title": "Elite clue scroll",
+          "why": "Complete an elite Treasure Trail.",
+          "wiki": "Treasure Trails/Full guide/Elite",
+          "icon": "Clue_scroll_(elite).png",
+          "hiscore": "Clue Scrolls (elite)",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        },
+        {
+          "id": "clue-master",
+          "title": "Master clue scroll",
+          "why": "Complete a master Treasure Trail.",
+          "wiki": "Treasure Trails/Full guide/Master",
+          "icon": "Clue_scroll_(master).png",
+          "hiscore": "Clue Scrolls (master)",
+          "playLog": true,
+          "members": true,
+          "skills": [],
+          "quests": [],
+          "mark": "complete"
+        }
+      ]
+    },
+    {
+      "id": "chores",
+      "title": "Chores",
+      "why": "Repeatable chores stay here. They are not Play Log tasks.",
+      "icon": "Seed_dibber.png",
+      "items": [
+        {
+          "id": "chore-herbs",
+          "title": "Herb runs",
+          "why": "Repeatable Farming chore. Not a Play Log task.",
+          "wiki": "Farming runs",
+          "icon": "Grimy_ranarr_weed.png",
+          "skills": [
+            {
+              "skill": "farming",
+              "level": 9
+            }
+          ],
+          "mark": "chore",
+          "members": true,
+          "quests": [],
+          "playLog": false
+        },
+        {
+          "id": "chore-birdhouses",
+          "title": "Birdhouses",
+          "why": "Repeatable Hunter chore on Fossil Island. Not a Play Log task.",
+          "wiki": "Bird house trapping",
+          "icon": "Bird_house.png",
+          "skills": [
+            {
+              "skill": "crafting",
+              "level": 5
+            },
+            {
+              "skill": "hunter",
+              "level": 5
+            }
+          ],
+          "quests": [
+            "Bone Voyage"
+          ],
+          "mark": "chore",
+          "members": true,
+          "playLog": false
+        },
+        {
+          "id": "chore-contracts",
+          "title": "Farming contracts",
+          "why": "Repeatable Farming Guild chore. Not a Play Log task.",
+          "wiki": "Farming contract",
+          "icon": "Seed_pack.png",
+          "skills": [
+            {
+              "skill": "farming",
+              "level": 45
+            }
+          ],
+          "mark": "chore",
+          "members": true,
+          "quests": [],
+          "playLog": false
+        },
+        {
+          "id": "chore-kingdom",
+          "title": "Managing Miscellania",
+          "why": "Repeatable kingdom chore. Not a Play Log task.",
+          "wiki": "Managing Miscellania",
+          "icon": "Coins_10000.png",
+          "quests": [
+            "Throne of Miscellania"
+          ],
+          "mark": "chore",
+          "members": true,
+          "skills": [],
+          "playLog": false
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "title": "Collections",
+      "why": "Capes and the collection log.",
+      "icon": "Collection_log.png",
+      "items": [
+        {
+          "id": "collect-quest-cape",
+          "title": "Quest point cape",
+          "why": "Complete every quest.",
+          "wiki": "Quest point cape",
+          "icon": "Quest_point_cape.png",
+          "playLog": true,
+          "mark": "collected",
+          "members": true,
+          "skills": [],
+          "quests": []
+        },
+        {
+          "id": "collect-diary-cape",
+          "title": "Achievement diary cape",
+          "why": "Complete every Achievement Diary.",
+          "wiki": "Achievement diary cape",
+          "icon": "Achievement_diary_cape.png",
+          "playLog": true,
+          "mark": "collected",
+          "members": true,
+          "skills": [],
+          "quests": []
+        },
+        {
+          "id": "collect-music-cape",
+          "title": "Music cape",
+          "why": "Unlock every non-holiday music track.",
+          "wiki": "Music cape",
+          "icon": "Music_cape.png",
+          "playLog": true,
+          "mark": "collected",
+          "members": true,
+          "skills": [],
+          "quests": []
+        },
+        {
+          "id": "collect-log",
+          "title": "Collection log",
+          "why": "Hiscores show how many collection log slots are filled.",
+          "wiki": "Collection log",
+          "icon": "Collection_log.png",
+          "members": false,
+          "hiscore": "Collections Logged",
+          "mark": "collected",
+          "skills": [],
+          "quests": [],
+          "playLog": false
+        }
+      ]
+    }
+  ]
+}

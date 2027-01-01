@@ -1,0 +1,1764 @@
+{
+  "Dragon pickaxe": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "mining",
+        "level": 61
+      }
+    ],
+    "quests": [],
+    "why": "You need 61 Mining to use it, and it is a members drop or volcanic mine reward."
+  },
+  "Rune pickaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "mining",
+        "level": 41
+      }
+    ],
+    "quests": [],
+    "why": "41 Mining is required to use a rune pickaxe."
+  },
+  "Adamant pickaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "mining",
+        "level": 31
+      }
+    ],
+    "quests": [],
+    "why": "31 Mining is required to use an adamant pickaxe."
+  },
+  "Mithril pickaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "mining",
+        "level": 21
+      }
+    ],
+    "quests": [],
+    "why": "21 Mining is required to use a mithril pickaxe."
+  },
+  "Dragon axe": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "woodcutting",
+        "level": 61
+      }
+    ],
+    "quests": [],
+    "why": "61 Woodcutting is required to use a dragon axe."
+  },
+  "Rune axe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "woodcutting",
+        "level": 41
+      }
+    ],
+    "quests": [],
+    "why": "41 Woodcutting is required to use a rune axe."
+  },
+  "Abyssal whip": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 70
+      },
+      {
+        "skill": "slayer",
+        "level": 85
+      }
+    ],
+    "quests": [],
+    "why": "70 Attack to wield and 85 Slayer to kill abyssal demons."
+  },
+  "Dragon scimitar": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 60
+      }
+    ],
+    "quests": [
+      "Monkey Madness I"
+    ],
+    "why": "Monkey Madness I unlocks the dragon scimitar, and 60 Attack is needed to wield it."
+  },
+  "Rune scimitar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Attack is required to wield a rune scimitar."
+  },
+  "Barrows gloves": {
+    "members": true,
+    "skills": [],
+    "quests": [
+      "Recipe for Disaster/Defeating the Culinaromancer"
+    ],
+    "why": "Complete Recipe for Disaster to buy Barrows gloves."
+  },
+  "Cape of Legends": {
+    "members": true,
+    "skills": [],
+    "quests": [
+      "Legends' Quest"
+    ],
+    "why": "Legends' Quest is required to enter the Legends' Guild and buy a Cape of Legends."
+  },
+  "Fighter torso": {
+    "members": true,
+    "skills": [],
+    "quests": [],
+    "why": "Barbarian Assault is available on members worlds."
+  },
+  "Fire cape": {
+    "members": true,
+    "skills": [],
+    "quests": [],
+    "why": "The Fight Caves are members content."
+  },
+  "Ava's assembler": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "ranged",
+        "level": 70
+      }
+    ],
+    "quests": [
+      "Animal Magnetism",
+      "Dragon Slayer II"
+    ],
+    "why": "Animal Magnetism, Dragon Slayer II, and 70 Ranged unlock Ava's assembler."
+  },
+  "Graceful hood": {
+    "members": true,
+    "skills": [],
+    "quests": [],
+    "why": "Graceful is bought with marks of grace on members rooftops."
+  },
+  "Nature rune": {
+    "members": false,
+    "skills": [],
+    "quests": [],
+    "why": "Nature runes can be bought or crafted after the right Runecraft level."
+  },
+  "Iron bar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "smithing",
+        "level": 15
+      }
+    ],
+    "quests": [],
+    "why": "15 Smithing is needed to smelt iron bars."
+  },
+  "Coins": {
+    "members": false,
+    "skills": [],
+    "quests": [],
+    "why": "Coins are available from the start."
+  },
+  "Lobster": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "fishing",
+        "level": 40
+      },
+      {
+        "skill": "cooking",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Fishing and 40 Cooking are the clean F2P lobster path."
+  },
+  "Shark": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "fishing",
+        "level": 76
+      },
+      {
+        "skill": "cooking",
+        "level": 80
+      }
+    ],
+    "quests": [],
+    "why": "76 Fishing and 80 Cooking to catch and cook sharks."
+  },
+  "Prayer potion(4)": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "herblore",
+        "level": 38
+      }
+    ],
+    "quests": [
+      "Druidic Ritual"
+    ],
+    "why": "Prayer potions need Druidic Ritual and 38 Herblore, or can be bought as a member."
+  },
+  "Dragon bones": {
+    "members": true,
+    "skills": [],
+    "quests": [],
+    "why": "Dragon bones come from members dragons."
+  },
+  "Oak plank": {
+    "members": true,
+    "skills": [],
+    "quests": [],
+    "why": "Planks are processed at the sawmill on members worlds, or bought."
+  },
+  "Gold bar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "smithing",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Smithing is needed to smelt gold bars."
+  },
+  "Law rune": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "runecraft",
+        "level": 54
+      }
+    ],
+    "quests": [
+      "Troll Stronghold"
+    ],
+    "why": "Troll Stronghold unlocks law runes, or buy them as a member."
+  },
+  "Stamina potion(4)": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "herblore",
+        "level": 77
+      }
+    ],
+    "quests": [],
+    "why": "Stamina potions are a members item; 77 Herblore to make them."
+  },
+  "Bronze pickaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "mining",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Mining is required to use a bronze pickaxe."
+  },
+  "Bronze axe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "woodcutting",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Woodcutting is required to use a bronze axe."
+  },
+  "Bronze scimitar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Bronze scimitar."
+  },
+  "Bronze sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Bronze sword."
+  },
+  "Bronze longsword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Bronze longsword."
+  },
+  "Bronze dagger": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Bronze dagger."
+  },
+  "Bronze mace": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Bronze mace."
+  },
+  "Bronze battleaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Bronze battleaxe."
+  },
+  "Bronze 2h sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Bronze 2h sword."
+  },
+  "Bronze platebody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze platebody."
+  },
+  "Bronze platelegs": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze platelegs."
+  },
+  "Bronze plateskirt": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze plateskirt."
+  },
+  "Bronze chainbody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze chainbody."
+  },
+  "Bronze full helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze full helm."
+  },
+  "Bronze med helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze med helm."
+  },
+  "Bronze kiteshield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze kiteshield."
+  },
+  "Bronze sq shield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze sq shield."
+  },
+  "Bronze boots": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Bronze boots."
+  },
+  "Iron pickaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "mining",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Mining is required to use a iron pickaxe."
+  },
+  "Iron axe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "woodcutting",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Woodcutting is required to use a iron axe."
+  },
+  "Iron scimitar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Iron scimitar."
+  },
+  "Iron sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Iron sword."
+  },
+  "Iron longsword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Iron longsword."
+  },
+  "Iron dagger": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Iron dagger."
+  },
+  "Iron mace": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Iron mace."
+  },
+  "Iron battleaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Iron battleaxe."
+  },
+  "Iron 2h sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Attack is required to use Iron 2h sword."
+  },
+  "Iron platebody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron platebody."
+  },
+  "Iron platelegs": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron platelegs."
+  },
+  "Iron plateskirt": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron plateskirt."
+  },
+  "Iron chainbody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron chainbody."
+  },
+  "Iron full helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron full helm."
+  },
+  "Iron med helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron med helm."
+  },
+  "Iron kiteshield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron kiteshield."
+  },
+  "Iron sq shield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron sq shield."
+  },
+  "Iron boots": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 1
+      }
+    ],
+    "quests": [],
+    "why": "1 Defence is required to wear Iron boots."
+  },
+  "Steel pickaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "mining",
+        "level": 6
+      }
+    ],
+    "quests": [],
+    "why": "6 Mining is required to use a steel pickaxe."
+  },
+  "Steel axe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "woodcutting",
+        "level": 6
+      }
+    ],
+    "quests": [],
+    "why": "6 Woodcutting is required to use a steel axe."
+  },
+  "Steel scimitar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Attack is required to use Steel scimitar."
+  },
+  "Steel sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Attack is required to use Steel sword."
+  },
+  "Steel longsword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Attack is required to use Steel longsword."
+  },
+  "Steel dagger": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Attack is required to use Steel dagger."
+  },
+  "Steel mace": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Attack is required to use Steel mace."
+  },
+  "Steel battleaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Attack is required to use Steel battleaxe."
+  },
+  "Steel 2h sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Attack is required to use Steel 2h sword."
+  },
+  "Steel platebody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel platebody."
+  },
+  "Steel platelegs": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel platelegs."
+  },
+  "Steel plateskirt": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel plateskirt."
+  },
+  "Steel chainbody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel chainbody."
+  },
+  "Steel full helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel full helm."
+  },
+  "Steel med helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel med helm."
+  },
+  "Steel kiteshield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel kiteshield."
+  },
+  "Steel sq shield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel sq shield."
+  },
+  "Steel boots": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 5
+      }
+    ],
+    "quests": [],
+    "why": "5 Defence is required to wear Steel boots."
+  },
+  "Black pickaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "mining",
+        "level": 11
+      }
+    ],
+    "quests": [],
+    "why": "11 Mining is required to use a black pickaxe."
+  },
+  "Black axe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "woodcutting",
+        "level": 11
+      }
+    ],
+    "quests": [],
+    "why": "11 Woodcutting is required to use a black axe."
+  },
+  "Black scimitar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Attack is required to use Black scimitar."
+  },
+  "Black sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Attack is required to use Black sword."
+  },
+  "Black longsword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Attack is required to use Black longsword."
+  },
+  "Black dagger": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Attack is required to use Black dagger."
+  },
+  "Black mace": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Attack is required to use Black mace."
+  },
+  "Black battleaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Attack is required to use Black battleaxe."
+  },
+  "Black 2h sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Attack is required to use Black 2h sword."
+  },
+  "Black platebody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black platebody."
+  },
+  "Black platelegs": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black platelegs."
+  },
+  "Black plateskirt": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black plateskirt."
+  },
+  "Black chainbody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black chainbody."
+  },
+  "Black full helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black full helm."
+  },
+  "Black med helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black med helm."
+  },
+  "Black kiteshield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black kiteshield."
+  },
+  "Black sq shield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black sq shield."
+  },
+  "Black boots": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 10
+      }
+    ],
+    "quests": [],
+    "why": "10 Defence is required to wear Black boots."
+  },
+  "Mithril axe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "woodcutting",
+        "level": 21
+      }
+    ],
+    "quests": [],
+    "why": "21 Woodcutting is required to use a mithril axe."
+  },
+  "Mithril scimitar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Attack is required to use Mithril scimitar."
+  },
+  "Mithril sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Attack is required to use Mithril sword."
+  },
+  "Mithril longsword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Attack is required to use Mithril longsword."
+  },
+  "Mithril dagger": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Attack is required to use Mithril dagger."
+  },
+  "Mithril mace": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Attack is required to use Mithril mace."
+  },
+  "Mithril battleaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Attack is required to use Mithril battleaxe."
+  },
+  "Mithril 2h sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Attack is required to use Mithril 2h sword."
+  },
+  "Mithril platebody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril platebody."
+  },
+  "Mithril platelegs": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril platelegs."
+  },
+  "Mithril plateskirt": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril plateskirt."
+  },
+  "Mithril chainbody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril chainbody."
+  },
+  "Mithril full helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril full helm."
+  },
+  "Mithril med helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril med helm."
+  },
+  "Mithril kiteshield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril kiteshield."
+  },
+  "Mithril sq shield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril sq shield."
+  },
+  "Mithril boots": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 20
+      }
+    ],
+    "quests": [],
+    "why": "20 Defence is required to wear Mithril boots."
+  },
+  "Adamant axe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "woodcutting",
+        "level": 31
+      }
+    ],
+    "quests": [],
+    "why": "31 Woodcutting is required to use a adamant axe."
+  },
+  "Adamant scimitar": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Attack is required to use Adamant scimitar."
+  },
+  "Adamant sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Attack is required to use Adamant sword."
+  },
+  "Adamant longsword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Attack is required to use Adamant longsword."
+  },
+  "Adamant dagger": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Attack is required to use Adamant dagger."
+  },
+  "Adamant mace": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Attack is required to use Adamant mace."
+  },
+  "Adamant battleaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Attack is required to use Adamant battleaxe."
+  },
+  "Adamant 2h sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Attack is required to use Adamant 2h sword."
+  },
+  "Adamant platebody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant platebody."
+  },
+  "Adamant platelegs": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant platelegs."
+  },
+  "Adamant plateskirt": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant plateskirt."
+  },
+  "Adamant chainbody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant chainbody."
+  },
+  "Adamant full helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant full helm."
+  },
+  "Adamant med helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant med helm."
+  },
+  "Adamant kiteshield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant kiteshield."
+  },
+  "Adamant sq shield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant sq shield."
+  },
+  "Adamant boots": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 30
+      }
+    ],
+    "quests": [],
+    "why": "30 Defence is required to wear Adamant boots."
+  },
+  "Rune sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Attack is required to use Rune sword."
+  },
+  "Rune longsword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Attack is required to use Rune longsword."
+  },
+  "Rune dagger": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Attack is required to use Rune dagger."
+  },
+  "Rune mace": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Attack is required to use Rune mace."
+  },
+  "Rune battleaxe": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Attack is required to use Rune battleaxe."
+  },
+  "Rune 2h sword": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Attack is required to use Rune 2h sword."
+  },
+  "Rune platebody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune platebody."
+  },
+  "Rune platelegs": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune platelegs."
+  },
+  "Rune plateskirt": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune plateskirt."
+  },
+  "Rune chainbody": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune chainbody."
+  },
+  "Rune full helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune full helm."
+  },
+  "Rune med helm": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune med helm."
+  },
+  "Rune kiteshield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune kiteshield."
+  },
+  "Rune sq shield": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune sq shield."
+  },
+  "Rune boots": {
+    "members": false,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 40
+      }
+    ],
+    "quests": [],
+    "why": "40 Defence is required to wear Rune boots."
+  },
+  "Dragon sword": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Attack is required to use Dragon sword."
+  },
+  "Dragon longsword": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Attack is required to use Dragon longsword."
+  },
+  "Dragon dagger": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Attack is required to use Dragon dagger."
+  },
+  "Dragon mace": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Attack is required to use Dragon mace."
+  },
+  "Dragon battleaxe": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Attack is required to use Dragon battleaxe."
+  },
+  "Dragon 2h sword": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "attack",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Attack is required to use Dragon 2h sword."
+  },
+  "Dragon platebody": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon platebody."
+  },
+  "Dragon platelegs": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon platelegs."
+  },
+  "Dragon plateskirt": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon plateskirt."
+  },
+  "Dragon chainbody": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon chainbody."
+  },
+  "Dragon full helm": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon full helm."
+  },
+  "Dragon med helm": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon med helm."
+  },
+  "Dragon kiteshield": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon kiteshield."
+  },
+  "Dragon sq shield": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon sq shield."
+  },
+  "Dragon boots": {
+    "members": true,
+    "skills": [
+      {
+        "skill": "defence",
+        "level": 60
+      }
+    ],
+    "quests": [],
+    "why": "60 Defence is required to wear Dragon boots."
+  }
+}

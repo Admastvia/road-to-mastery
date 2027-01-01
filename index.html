@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#050505" />
+    <title>OSRS Road to Mastery</title>
+    <link rel="icon" href="https://oldschool.runescape.wiki/images/Old_School_RuneScape_logo.png" />
+    <link rel="stylesheet" href="styles.css?v=release3" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <h1>Road to Mastery</h1>
+        <div class="top-brand">
+          <img
+            class="osrs-logo"
+            src="https://oldschool.runescape.wiki/images/thumb/Old_School_RuneScape_logo.png/320px-Old_School_RuneScape_logo.png"
+            alt="Old School RuneScape"
+          />
+          <p class="top-meta" id="top-meta">Not synced</p>
+        </div>
+      </header>
+
+      <p class="banner" id="banner" role="status"></p>
+      <div class="toast hidden" id="toast" role="status"></div>
+      <div class="skill-tip hidden" id="skill-tip" role="tooltip"></div>
+      <div class="confirm hidden" id="confirm" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+        <div class="confirm-card">
+          <h2 id="confirm-title">Are you sure?</h2>
+          <p>Clear every task from the Play Log? Completed marks stay on Goals.</p>
+          <div class="confirm-actions">
+            <button type="button" class="ghost" id="confirm-cancel">Cancel</button>
+            <button type="button" class="ghost confirm-ok" id="confirm-ok">Clear</button>
+          </div>
+        </div>
+      </div>
+      <div class="confirm hidden" id="feedback" role="dialog" aria-modal="true" aria-labelledby="feedback-title">
+        <form class="confirm-card feedback-card stack" id="feedback-form">
+          <h2 id="feedback-title">Feedback</h2>
+          <label for="feedback-type">Type
+            <select id="feedback-type">
+              <option value="bug">Something is broken</option>
+              <option value="data">Wrong or missing game data</option>
+              <option value="idea">Idea for improvement</option>
+            </select>
+          </label>
+          <label for="feedback-message">Details
+            <textarea id="feedback-message" rows="6" maxlength="2000" required placeholder="What happened, or what should change?"></textarea>
+          </label>
+          <p class="muted">This opens a GitHub issue with a report you can review before sending. Character name and Play Log stay out unless you type them.</p>
+          <div class="confirm-actions">
+            <button type="button" class="ghost" id="feedback-cancel">Cancel</button>
+            <button type="submit" class="btn" id="feedback-send">Open GitHub issue</button>
+          </div>
+        </form>
+      </div>
+
+      <main>
+        <section class="view" id="view-play" data-view="play"></section>
+        <section class="view hidden" id="view-quests" data-view="quests"></section>
+        <section class="view hidden" id="view-skills" data-view="skills"></section>
+        <section class="view hidden" id="view-money" data-view="money"></section>
+        <section class="view hidden" id="view-account" data-view="account"></section>
+      </main>
+    </div>
+
+    <div class="float-actions" id="float-actions">
+      <label class="toggle hide-completed-float hidden" id="hide-completed-float-wrap">
+        <input type="checkbox" id="hide-completed-float" />
+        Hide completed
+      </label>
+      <button type="button" class="to-top hidden" id="to-top">Back to top</button>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Main">
+      <button type="button" class="nav-btn" data-tab="quests">
+        <img class="nav-icon" src="https://oldschool.runescape.wiki/images/Max_cape.png" alt="" />
+        <span>Goals</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="skills">
+        <img class="nav-icon" src="https://oldschool.runescape.wiki/images/Skills_icon.png" alt="" />
+        <span>Skills</span>
+      </button>
+      <button type="button" class="nav-btn is-active" data-tab="play">
+        <img class="nav-icon" src="https://oldschool.runescape.wiki/images/Inventory.png" alt="" />
+        <span>Play Log</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="money">
+        <img class="nav-icon" src="https://oldschool.runescape.wiki/images/Coins_10000.png" alt="" />
+        <span>GP/hr</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="account">
+        <img class="nav-icon" src="https://oldschool.runescape.wiki/images/Jagex_small_logo.png" alt="" />
+        <span>Account</span>
+      </button>
+    </nav>
+
+    <script src="app.js?v=release3"></script>
+  </body>
+</html>
