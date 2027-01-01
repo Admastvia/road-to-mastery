@@ -6,7 +6,10 @@
     <meta name="theme-color" content="#050505" />
     <title>OSRS Road to Mastery</title>
     <link rel="icon" href="https://oldschool.runescape.wiki/images/Old_School_RuneScape_logo.png" />
-    <link rel="stylesheet" href="styles.css?v=release3" />
+    <script>
+      document.documentElement.dataset.layout = window.matchMedia("(min-width: 960px)").matches ? "desktop" : "mobile";
+    </script>
+    <link rel="stylesheet" href="styles.css?v=v11l" />
   </head>
   <body>
     <div class="app">
@@ -96,6 +99,6 @@
       </button>
     </nav>
 
-    <script src="app.js?v=release3"></script>
+    <script src="app.js?v=v11l"></script>
   </body>
 </html>

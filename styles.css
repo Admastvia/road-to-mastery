@@ -738,6 +738,10 @@ textarea {
   align-items: center;
 }
 
+.log-card.money-log .money-head {
+  grid-template-columns: auto 1fr auto auto;
+}
+
 .icon, .item-icon {
   width: 32px;
   height: 32px;
@@ -781,7 +785,7 @@ textarea {
   text-decoration: none;
 }
 
-.money-title a:hover, .quest-title a:hover { text-decoration: underline; }
+.money-title a:hover, .quest-title a:hover, .log-title a:hover { text-decoration: underline; }
 
 .pills {
   display: flex;
@@ -913,9 +917,12 @@ body.is-reordering {
   color: var(--soft);
   font-size: 16px;
   line-height: 16px;
+  white-space: nowrap;
+  flex: 0 0 auto;
 }
 
 .sort-label select {
+  width: auto;
   border: 1px solid var(--line);
   background: var(--raise);
   border-radius: 12px;
@@ -1004,6 +1011,34 @@ body.is-reordering {
   background: var(--raise);
   border-radius: 14px;
   padding: 13px 14px;
+}
+
+.banked-goal-toggle {
+  margin-left: 0;
+  justify-self: start;
+}
+
+.banked-goal {
+  display: grid;
+  gap: 8px;
+}
+
+.banked-goal label,
+.banked-goal-togo > span {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.banked-goal-togo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.money-goal-time {
+  color: var(--soft);
 }
 
 .banked-card .hint {
@@ -1670,6 +1705,112 @@ input[type="checkbox"] {
 
   .account-skills .account-skill.skill-card strong {
     font-size: 32px;
+  }
+}
+
+html[data-layout="desktop"] {
+  --nav: 0px;
+  --side: 228px;
+}
+
+html[data-layout="desktop"] body {
+  padding: 28px 32px 40px calc(var(--side) + 32px);
+}
+
+html[data-layout="desktop"] .app {
+  width: min(1180px, 100%);
+}
+
+html[data-layout="desktop"] .bottom-nav {
+  top: 0;
+  right: auto;
+  bottom: 0;
+  width: var(--side);
+  grid-template-columns: 1fr;
+  align-content: start;
+  gap: 8px;
+  padding: 28px 16px;
+  border-top: 0;
+  border-right: 1px solid var(--line);
+}
+
+html[data-layout="desktop"] .nav-btn {
+  grid-template-columns: 22px 1fr;
+  justify-items: start;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  text-align: left;
+}
+
+html[data-layout="desktop"] .float-actions {
+  right: 24px;
+  bottom: 24px;
+}
+
+html[data-layout="desktop"] .account-stats {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+html[data-layout="desktop"] .account-share {
+  max-width: 440px;
+}
+
+@media (min-width: 1200px) {
+  html[data-layout="desktop"] #view-account > .stack {
+    grid-template-columns: 440px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  html[data-layout="desktop"] #view-account > .stack > :not(.account-share):not(.account-hiscores) {
+    grid-column: 1 / -1;
+  }
+}
+
+html[data-layout="desktop"] #goal-list,
+html[data-layout="desktop"] #skill-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+html[data-layout="desktop"] #goal-list .goal-card:has(.goal-detail),
+html[data-layout="desktop"] #skill-list .skill-card:has(.skill-detail),
+html[data-layout="desktop"] #goal-list .empty,
+html[data-layout="desktop"] #skill-list .empty {
+  grid-column: 1 / -1;
+}
+
+html[data-layout="desktop"] .goal-detail {
+  grid-template-columns: 1fr 1fr;
+}
+
+html[data-layout="desktop"] .goal-detail-tools,
+html[data-layout="desktop"] .goal-detail .empty,
+html[data-layout="desktop"] .goal-detail .goal-item:not(.is-complete) {
+  grid-column: 1 / -1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nav-btn:hover,
+  .ghost:hover,
+  .text-link:hover,
+  .goal-head:hover,
+  .skill-head:hover {
+    color: var(--text);
+  }
+
+  .nav-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .card:hover,
+  .skill-card:hover,
+  .money-card:hover,
+  .log-card:hover,
+  .goal-card:hover,
+  .goal-item:hover {
+    border-color: #3a3a3a;
   }
 }
 

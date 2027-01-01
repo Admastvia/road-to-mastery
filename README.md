@@ -1,6 +1,6 @@
 # OSRS Road to Mastery
 
-A mobile-first progress app for Old School RuneScape. The Play Log starts empty. Add quests, goals, training, custom tasks, and items to obtain when you want them on the list.
+A progress app for Old School RuneScape. The Play Log starts empty. Add quests, goals, training, custom tasks, and items to obtain when you want them on the list. Narrow screens keep the mobile layout. Wider laptop screens use a side menu and a wider workspace.
 
 This is an unofficial fan app. It is not affiliated with Jagex. Progress stays in the browser unless you export a backup.
 
@@ -20,11 +20,13 @@ Local sync reads the official hiscores. Wise Old Man is used only if that lookup
 
 ## Tabs
 
-- **Play Log** — a personal list that starts empty, with move-to-reorder, an obtain-item search across Grand Exchange, untradeable, and non-Grand Exchange tradeable items, and a Goals recommendation when the list is empty
+- **Play Log** — a personal list that starts empty, with move-to-reorder, an obtain-item search across Grand Exchange, untradeable, and non-Grand Exchange tradeable items, and a Goals recommendation when the list is empty. Money making methods added from GP/hr show the same hourly rate, capital, and requirement details as the GP/hr tab.
 - **Goals** — quests, diaries, Combat Achievements, unlocks, minigames, bosses, clues, chores, and collections, with completion marks, hiscores counts, requirement checks, and Add or Add all for tasks that belong on the Play Log
-- **Skills** — current level, total XP, progress to the next level and to 99, sortable, plus the recommended training method linked to the wiki, a search for that skill’s wiki leveling methods, and gear
-- **Money** — OSRS Wiki Money making guide methods repriced from live Grand Exchange data, with Ironman, F2P, and requirement filters, labeled hourly profit, capital, intensity, buy/sell quantities, and a search that can add a method to the Play Log
-- **Account** — sync, progress export and import, compact skill overview, sortable hiscores activities, and Feedback
+- **Skills** — current level, total XP, progress to the next level and to 99, sortable, plus the recommended training method linked to the wiki, a search for that skill’s wiki leveling methods, and gear. The 200m checkbox beside F2P switches those calculations from the 13,034,431 XP needed for 99 to 200 million XP. Levels still stop at 99.
+- **Money** — OSRS Wiki Money making guide methods repriced from live Grand Exchange data, with Ironman, F2P, and requirement filters, labeled hourly profit, capital, intensity, buy/sell quantities, and a search that can add a method to the Play Log. Items with no Grand Exchange price use that method's wiki guide unit price. Banked GP goal shows how much GP is left and how long each method would take to reach that amount.
+- **Account** — sync, banked GP shared with the GP/hr tab, progress export and import, compact skill overview, sortable hiscores activities, and Feedback
+
+Version 1.1 adds the laptop layout. The app chooses mobile or desktop from the screen width, so a later pass can adjust defaults from how the app is actually used.
 
 ## Backup progress
 

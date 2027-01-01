@@ -1,7 +1,8 @@
 const STORAGE_KEY = "osrs-road-to-mastery-v2";
 const LEGACY_STORAGE_KEY = "osrs-road-to-max-v2";
 const FEEDBACK_REPO = "Admastvia/road-to-mastery";
-const APP_VERSION = "1.0.0";
+const APP_VERSION = "1.1.0";
+const DESKTOP_LAYOUT = window.matchMedia("(min-width: 960px)");
 const MAX_LEVEL = 99;
 const MAX_XP = 200_000_000;
 const XP_99 = 13_034_431;
@@ -64,6 +65,7 @@ const state = {
   hideCompletedGoals: {},
   hideCompletedGoalsDefault: true,
   f2pOnly: false,
+  goal200m: false,
   questFilter: "all",
   skillSort: "xp",
   skillDir: "desc",
@@ -73,6 +75,8 @@ const state = {
   bankedGp: 0,
   moneyGpHrAsk: false,
   moneyGpHrRange: "",
+  moneyBankedGoalOpen: false,
+  bankedGpGoal: 0,
   moneySearchOpen: false,
   moneyCategories: null,
   moneyIntensities: null,
@@ -133,7 +137,7 @@ let moneyTipAnchor = null;
 let moneyTipHideTimer = 0;
 const MONEY_INTENSITIES = ["Low", "Moderate", "High"];
 const MONEY_PROFIT_TIP =
-  'Displayed net profit may differ from the <span class="osrs-yellow">wiki guide</span>. Road to Mastery uses <span class="osrs-yellow">live GE prices</span> on inputs and outputs, and uses each wiki method\'s hourly quantities. If <span class="osrs-orange">banked GP</span> is below a method\'s <span class="osrs-orange">upfront cost</span>, the hourly rate is <span class="osrs-orange">scaled down</span>. <span class="osrs-cyan">Low volume</span> means the GE usually trades fewer of an output than the method produces in an hour, so the hourly rate is scaled down.';
+  'Displayed net profit may differ from the <span class="osrs-yellow">wiki guide</span>. Road to Mastery uses <span class="osrs-yellow">live GE prices</span> on inputs and outputs, and uses each wiki method\'s hourly quantities. Items with no Grand Exchange price use that method\'s <span class="osrs-yellow">money making guide unit price</span>. If <span class="osrs-orange">banked GP</span> is below a method\'s <span class="osrs-orange">upfront cost</span>, the hourly rate is <span class="osrs-orange">scaled down</span>. <span class="osrs-cyan">Low volume</span> means the GE usually trades fewer of an output than the method produces in an hour, so the hourly rate is scaled down.';
 const MONEY_GP_HR_RANGES = [
   { id: "up-500k", label: "Up to 500k", max: 500_000 },
   { id: "up-1m", label: "Up to 1M", max: 1_000_000 },
@@ -159,7 +163,12 @@ const SKIP_GUIDE_SECTION =
 
 init();
 
+function applyLayout() {
+  document.documentElement.dataset.layout = DESKTOP_LAYOUT.matches ? "desktop" : "mobile";
+}
+
 async function init() {
+  applyLayout();
   const firstVisit = !localStorage.getItem(STORAGE_KEY) && !localStorage.getItem(LEGACY_STORAGE_KEY);
   restore();
   if (firstVisit) state.tab = "account";
@@ -188,6 +197,8 @@ async function init() {
 }
 
 function bindChrome() {
+  applyLayout();
+  DESKTOP_LAYOUT.addEventListener("change", applyLayout);
   document.querySelectorAll(".nav-btn").forEach((button) => {
     button.addEventListener("click", () => {
       state.tab = button.dataset.tab;
@@ -503,6 +514,8 @@ function renderPlay() {
   } else {
     items.forEach((item) => list.appendChild(playCard(item)));
     bindPlayDrag(list);
+    bindMoneyProfitTips(list);
+    bindMoneyKphInputs(list);
   }
 
   document.getElementById("hide-completed").addEventListener("change", (event) => {
@@ -547,6 +560,10 @@ function playCard(item) {
     card.innerHTML = completedTileHtml(titleHtml(item), completedQpText(item, quest), true);
     card.querySelector(".check").addEventListener("change", (event) => setComplete(item, event.target.checked));
     return card;
+  }
+  if (item.type === "money") {
+    const moneyCardNode = moneyPlayCard(card, item, clearing);
+    if (moneyCardNode) return moneyCardNode;
   }
   const status = playItemStatus(item);
   card.innerHTML = `
@@ -1473,16 +1490,22 @@ function renderSkills() {
             <option value="level" ${state.skillSort === "level" ? "selected" : ""}>Level</option>
             <option value="xp" ${state.skillSort === "xp" ? "selected" : ""}>Total XP</option>
             <option value="time" ${state.skillSort === "time" ? "selected" : ""}>Time to next level</option>
-            <option value="maxed" ${state.skillSort === "maxed" ? "selected" : ""}>% to 99</option>
+            <option value="maxed" ${state.skillSort === "maxed" ? "selected" : ""}>% to ${skillGoalLabel()}</option>
           </select>
         </label>
         ${f2pToggleHtml("skills-f2p")}
+        <label class="toggle"><input type="checkbox" id="skills-200m" ${state.goal200m ? "checked" : ""} /> 200m</label>
         <button type="button" class="ghost" id="skill-dir">${state.skillDir === "asc" ? "Ascending" : "Descending"}</button>
       </div>
       <div class="stack" id="skill-list"></div>
     </div>
   `;
   bindF2pToggle("skills-f2p");
+  document.getElementById("skills-200m").addEventListener("change", (event) => {
+    state.goal200m = event.target.checked;
+    persist();
+    renderSkills();
+  });
   const list = document.getElementById("skill-list");
   if (!skills.length) {
     list.innerHTML = `<div class="card empty">No skills match this filter.</div>`;
@@ -1500,7 +1523,7 @@ function renderSkills() {
         <div>
           <div class="skill-title-row"><a class="skill-title-link" href="${escapeHtml(wikiUrl(skillTrainingPage(skill.id)))}" target="_blank" rel="noreferrer">${escapeHtml(skill.name)}</a><span class="meta skill-xp">${formatNumber(current.xp)} total XP</span></div>
           <div class="meta">${skillNextLevelMeta(current, method)}</div>
-          <div class="meta skill-pct">${formatPct(pctTo99(current))}% to 99</div>
+          <div class="meta skill-pct">${formatPct(pctToSkillGoal(current))}% to ${skillGoalLabel()}</div>
         </div>
         <strong>${current.level}</strong>
       </div>
@@ -1584,7 +1607,7 @@ function sortedSkills() {
     const current = state.skills[skill.id];
     if (state.skillSort === "level") return current.level;
     if (state.skillSort === "time" || state.skillSort === "next") return minutesToNextLevel(current, currentMethod(skill.id));
-    if (state.skillSort === "maxed") return pctTo99(current);
+    if (state.skillSort === "maxed") return pctToSkillGoal(current);
     return current.xp;
   };
   skills.sort((a, b) => {
@@ -1613,7 +1636,7 @@ function formatDurationMinutes(totalMinutes) {
 }
 
 function minutesToNextLevel(skill, method) {
-  const remaining = xpToNext(skill);
+  const remaining = skillRemainingXp(skill);
   const rate = Number(method?.xp) || 0;
   if (remaining <= 0) return 0;
   if (rate <= 0) return Number.POSITIVE_INFINITY;
@@ -1628,6 +1651,9 @@ function timeToNextLevel(skill, method) {
 
 function skillNextLevelMeta(skill, method) {
   const time = timeToNextLevel(skill, method);
+  if (state.goal200m && skill.level >= MAX_LEVEL) {
+    return `${formatNumber(skillRemainingXp(skill))} XP to 200m${time ? ` <span class="skill-next-time">| ${time}</span>` : ""}`;
+  }
   return `${formatNumber(xpToNext(skill))} XP to next level${time ? ` <span class="skill-next-time">| ${time}</span>` : ""}`;
 }
 
@@ -1637,6 +1663,13 @@ function xpForNextLevel(skill) {
 }
 
 function skillTipText(skill, current) {
+  if (state.goal200m && current.level >= MAX_LEVEL) {
+    return [
+      `${skill.name} XP: ${formatNumber(current.xp)}`,
+      `200m: ${formatNumber(MAX_XP)}`,
+      `Remaining: ${formatNumber(skillRemainingXp(current))}`,
+    ].join("\n");
+  }
   return [
     `${skill.name} XP: ${formatNumber(current.xp)}`,
     `Next level: ${formatNumber(xpForNextLevel(current))}`,
@@ -1644,8 +1677,25 @@ function skillTipText(skill, current) {
   ].join("\n");
 }
 
+function skillGoalXp() {
+  return state.goal200m ? MAX_XP : XP_99;
+}
+
+function skillGoalLabel() {
+  return state.goal200m ? "200m" : "99";
+}
+
+function skillRemainingXp(skill) {
+  if (state.goal200m && skill.level >= MAX_LEVEL) return Math.max(0, MAX_XP - skill.xp);
+  return xpToNext(skill);
+}
+
+function pctToSkillGoal(skill) {
+  return clamp((skill.xp / skillGoalXp()) * 100, 0, 100);
+}
+
 function pctTo99(skill) {
-  return clamp((skill.xp / XP_99) * 100, 0, 100);
+  return pctToSkillGoal(skill);
 }
 
 function formatPct(value) {
@@ -1654,6 +1704,7 @@ function formatPct(value) {
 
 function renderMoney() {
   hideSkillTip();
+  if (syncBankedGpGoalFloor()) persist();
   const methods = rankedMoney();
   const bankedAbbrev = osrsCoinAbbrev(state.bankedGp);
   ui.views.money.innerHTML = `
@@ -1689,6 +1740,22 @@ function renderMoney() {
                 `<option value="${range.id}" ${state.moneyGpHrRange === range.id ? "selected" : ""}>${escapeHtml(range.label)}</option>`
             ).join("")}
           </select>
+        </div>`
+            : ""
+        }
+        <button type="button" class="gphr-ask-link banked-goal-toggle" id="banked-goal-toggle">Banked GP goal</button>
+        ${
+          state.moneyBankedGoalOpen
+            ? `<div class="banked-goal">
+          <label for="banked-gp-goal">Banked GP goal</label>
+          <div class="banked-row">
+            <input id="banked-gp-goal" type="text" inputmode="text" autocomplete="off" value="${state.bankedGpGoal ? formatGroupedGp(state.bankedGpGoal) : ""}" placeholder="${state.bankedGp ? formatGroupedGp(state.bankedGp) : "0"}" />
+            ${bankedCoinSummaryHtml("banked-goal-osrs", state.bankedGpGoal)}
+          </div>
+          <div class="banked-goal-togo">
+            <span>To go</span>
+            ${bankedCoinSummaryHtml("banked-goal-togo", bankedGpToGo())}
+          </div>
         </div>`
             : ""
         }
@@ -1738,6 +1805,43 @@ function renderMoney() {
     persist();
     renderMoney();
   });
+  document.getElementById("banked-goal-toggle").addEventListener("click", () => {
+    state.moneyBankedGoalOpen = !state.moneyBankedGoalOpen;
+    if (state.moneyBankedGoalOpen) syncBankedGpGoalFloor();
+    persist();
+    renderMoney();
+    if (state.moneyBankedGoalOpen) document.getElementById("banked-gp-goal")?.focus();
+  });
+  const bankedGoalInput = document.getElementById("banked-gp-goal");
+  if (bankedGoalInput) {
+    const commitBankedGpGoal = () => {
+      const parsed = readBankedGp(bankedGoalInput.value);
+      if (!parsed.ok) {
+        bankedGoalInput.value = state.bankedGpGoal ? formatGroupedGp(state.bankedGpGoal) : "";
+        paintCoinAbbrev("banked-goal-osrs", state.bankedGpGoal);
+        paintCoinAbbrev("banked-goal-togo", bankedGpToGo());
+        return;
+      }
+      const next = clampBankedGpGoal(parsed.amount);
+      const raised = next > parsed.amount;
+      state.bankedGpGoal = next;
+      persist();
+      renderMoney();
+      if (raised) flash("Banked GP goal cannot be below banked GP.");
+    };
+    bankedGoalInput.addEventListener("input", () => {
+      const parsed = readBankedGp(bankedGoalInput.value);
+      if (!parsed.ok) return;
+      paintCoinAbbrev("banked-goal-osrs", parsed.amount);
+      paintCoinAbbrev("banked-goal-togo", Math.max(0, parsed.amount - (state.bankedGp || 0)));
+    });
+    bankedGoalInput.addEventListener("change", commitBankedGpGoal);
+    bankedGoalInput.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter") return;
+      event.preventDefault();
+      commitBankedGpGoal();
+    });
+  }
   document.getElementById("money-search-toggle").addEventListener("click", () => {
     state.moneySearchOpen = !state.moneySearchOpen;
     if (!state.moneySearchOpen) moneySearchQuery = "";
@@ -1754,28 +1858,7 @@ function renderMoney() {
       renderMoney();
     });
   }
-  const bankedInput = document.getElementById("banked-gp");
-  const commitBankedGp = () => {
-    const parsed = readBankedGp(bankedInput.value);
-    if (!parsed.ok) {
-      bankedInput.value = state.bankedGp ? formatGroupedGp(state.bankedGp) : "";
-      paintBankedAbbrev(state.bankedGp);
-      return;
-    }
-    state.bankedGp = parsed.amount;
-    persist();
-    renderMoney();
-  };
-  bankedInput.addEventListener("input", () => {
-    const parsed = readBankedGp(bankedInput.value);
-    if (parsed.ok) paintBankedAbbrev(parsed.amount);
-  });
-  bankedInput.addEventListener("change", commitBankedGp);
-  bankedInput.addEventListener("keydown", (event) => {
-    if (event.key !== "Enter") return;
-    event.preventDefault();
-    commitBankedGp();
-  });
+  bindBankedGpField("banked-gp", "banked-osrs", renderMoney);
   const search = document.getElementById("money-search");
   if (search) {
     search.addEventListener("input", () => {
@@ -1877,8 +1960,6 @@ function moneyCard(method) {
 }
 
 function moneyCardHtml(method) {
-  const banked = state.bankedGp > 0 ? state.bankedGp : 0;
-  const scaled = banked > 0 && method.capital > banked;
   return `
     <div class="money-head">
       ${itemImg(method.outputs[0]?.name || method.inputs[0]?.name || "Coins")}
@@ -1886,15 +1967,62 @@ function moneyCardHtml(method) {
         <div class="money-title"><a href="${method.wiki}" target="_blank" rel="noreferrer">${escapeHtml(moneyTitle(method))}</a></div>
         <div class="meta money-meta">${moneyMetaHtml(method)}</div>
       </div>
-      <div class="profit-block">
-        <div class="profit-row">
-          <div class="profit">${formatGp(method.adjusted)}</div>
-          <button type="button" class="profit-help" aria-label="How profit is calculated">?</button>
-        </div>
-        <div class="meta">GP/hr</div>
-      </div>
+      ${moneyProfitHtml(method)}
     </div>
+    ${moneyMethodDetailsHtml(method)}
+  `;
+}
+
+function moneyPlayCard(card, item, clearing) {
+  const source = data.money.find((entry) => entry.id === item.moneyId);
+  if (!source) return null;
+  const method = evaluateMethod(source);
+  card.classList.add("money-log");
+  card.dataset.moneyId = source.id;
+  card.innerHTML = `
+    <div class="money-head">
+      ${iconFor(item)}
+      <div>
+        <div class="log-title">${titleHtml(item)}</div>
+        <div class="meta money-meta">${moneyMetaHtml(method)}</div>
+      </div>
+      ${moneyProfitHtml(method)}
+      <input class="check" type="checkbox" ${clearing ? "checked" : ""} aria-label="Mark complete" />
+    </div>
+    ${moneyMethodDetailsHtml(method)}
+    <div class="row">
+      <button type="button" class="ghost drag-handle" data-drag="1" aria-label="Move to reorder">Move</button>
+      <button type="button" class="ghost" data-remove="1">Remove</button>
+    </div>
+  `;
+  card.querySelector(".check").addEventListener("change", (event) => setComplete(item, event.target.checked));
+  if (clearing) {
+    card.querySelectorAll("input, button").forEach((node) => {
+      node.disabled = true;
+    });
+  }
+  card.querySelector("[data-remove]")?.addEventListener("click", () => removeItem(item.id));
+  return card;
+}
+
+function moneyProfitHtml(method) {
+  return `
+    <div class="profit-block">
+      <div class="profit-row">
+        <div class="profit">${formatGp(method.adjusted)}</div>
+        <button type="button" class="profit-help" aria-label="How profit is calculated">?</button>
+      </div>
+      <div class="meta">GP/hr</div>
+    </div>
+  `;
+}
+
+function moneyMethodDetailsHtml(method) {
+  const banked = state.bankedGp > 0 ? state.bankedGp : 0;
+  const scaled = banked > 0 && method.capital > banked;
+  return `
     <div class="progress-line money-rate-line">${moneyRateLineHtml(method, banked, scaled)}</div>
+    <div class="money-goal-time-slot">${moneyGoalTimeHtml(method)}</div>
     <div class="money-capital-slot">${moneyCapitalHtml(method)}</div>
     ${
       method.wikiKph || method.kph
@@ -1926,6 +2054,44 @@ function moneyCapitalHtml(method) {
     : "";
 }
 
+function minBankedGpGoal() {
+  return Math.max(0, Number(state.bankedGp) || 0);
+}
+
+function clampBankedGpGoal(amount) {
+  const min = minBankedGpGoal();
+  const value = Math.max(0, Number(amount) || 0);
+  if (value <= 0 && min <= 0) return 0;
+  return Math.max(value, min);
+}
+
+function syncBankedGpGoalFloor() {
+  if (!state.moneyBankedGoalOpen && !(state.bankedGpGoal > 0)) return false;
+  const next = clampBankedGpGoal(state.bankedGpGoal);
+  if (next === state.bankedGpGoal) return false;
+  state.bankedGpGoal = next;
+  return true;
+}
+
+function bankedGpToGo() {
+  if (!(state.bankedGpGoal > 0)) return 0;
+  return Math.max(0, state.bankedGpGoal - (state.bankedGp || 0));
+}
+
+function bankedCoinSummaryHtml(id, amount) {
+  const abbrev = osrsCoinAbbrev(amount);
+  return `<div class="banked-osrs" id="${id}">${itemImg("Coins")}<span class="banked-abbrev ${abbrev.tone}">${escapeHtml(abbrev.text)}</span></div>`;
+}
+
+function moneyGoalTimeHtml(method) {
+  if (!state.moneyBankedGoalOpen || !(state.bankedGpGoal > 0)) return "";
+  const remaining = bankedGpToGo();
+  if (remaining <= 0) return `<div class="progress-line money-goal-time">Goal GP reached.</div>`;
+  const rate = Number(method.adjusted) || 0;
+  if (rate <= 0) return `<div class="progress-line money-goal-time">Time until goal GP: no profit at this rate</div>`;
+  return `<div class="progress-line money-goal-time">Time until goal GP: ${escapeHtml(formatDurationMinutes((remaining / rate) * 60))}</div>`;
+}
+
 function formatKphInput(value) {
   const amount = Number(value);
   if (!Number.isFinite(amount) || amount <= 0) return "";
@@ -1940,10 +2106,10 @@ function parseKphInput(value) {
   return amount;
 }
 
-function bindMoneyKphInputs() {
-  document.querySelectorAll(".money-kph-input").forEach((input) => {
+function bindMoneyKphInputs(root = document) {
+  root.querySelectorAll(".money-kph-input").forEach((input) => {
     input.addEventListener("input", () => {
-      const card = input.closest(".money-card");
+      const card = input.closest(".money-card, .money-log");
       const methodId = card?.dataset.moneyId;
       if (!methodId) return;
       const parsed = parseKphInput(input.value);
@@ -1956,15 +2122,19 @@ function bindMoneyKphInputs() {
       refreshMoneyCard(card, evaluateMethod(source));
     });
     input.addEventListener("change", () => {
-      const card = input.closest(".money-card");
+      const card = input.closest(".money-card, .money-log");
       const methodId = card?.dataset.moneyId;
       const source = data.money.find((method) => method.id === methodId);
       if (!source) return;
       const parsed = parseKphInput(input.value);
       if (parsed == null || parsed === Number(source.kph)) delete state.moneyKph[methodId];
       else state.moneyKph[methodId] = parsed;
-      const previousIndex = [...document.querySelectorAll(".money-card")].findIndex((entry) => entry.dataset.moneyId === methodId);
       persist();
+      if (card?.classList.contains("money-log")) {
+        renderPlay();
+        return;
+      }
+      const previousIndex = [...document.querySelectorAll(".money-card")].findIndex((entry) => entry.dataset.moneyId === methodId);
       renderMoney();
       revealMovedMoneyCard(methodId, previousIndex);
     });
@@ -1995,10 +2165,12 @@ function refreshMoneyCard(card, method) {
   const profit = card.querySelector(".profit");
   const meta = card.querySelector(".money-meta");
   const rate = card.querySelector(".money-rate-line");
+  const goalTime = card.querySelector(".money-goal-time-slot");
   const capital = card.querySelector(".money-capital-slot");
   if (profit) profit.textContent = formatGp(method.adjusted);
   if (meta) meta.innerHTML = moneyMetaHtml(method);
   if (rate) rate.innerHTML = moneyRateLineHtml(method, banked, scaled);
+  if (goalTime) goalTime.innerHTML = moneyGoalTimeHtml(method);
   if (capital) capital.innerHTML = moneyCapitalHtml(method);
 }
 
@@ -2170,9 +2342,9 @@ function bindMoneyTipButton(button, showTip) {
   });
 }
 
-function bindMoneyProfitTips() {
-  document.querySelectorAll(".profit-help").forEach((button) => bindMoneyTipButton(button, showMoneyProfitTip));
-  document.querySelectorAll(".profit-block").forEach((block) => {
+function bindMoneyProfitTips(root = document) {
+  root.querySelectorAll(".profit-help").forEach((button) => bindMoneyTipButton(button, showMoneyProfitTip));
+  root.querySelectorAll(".profit-block").forEach((block) => {
     block.addEventListener("pointerenter", () => {
       if (moneyTipPinned && moneyTipAnchor && block.contains(moneyTipAnchor)) cancelMoneyTipHide();
     });
@@ -2234,14 +2406,45 @@ function itemTradeStatus(name) {
   return "";
 }
 
-function paintBankedAbbrev(value) {
-  const node = document.getElementById("banked-osrs");
+function paintCoinAbbrev(id, value) {
+  const node = document.getElementById(id);
   if (!node) return;
   const abbrev = osrsCoinAbbrev(value);
   const label = node.querySelector(".banked-abbrev");
   if (!label) return;
   label.className = `banked-abbrev ${abbrev.tone}`;
   label.textContent = abbrev.text;
+}
+
+function paintBankedAbbrev(value) {
+  paintCoinAbbrev("banked-osrs", value);
+}
+
+function bindBankedGpField(inputId, abbrevId, rerender) {
+  const input = document.getElementById(inputId);
+  if (!input) return;
+  const commit = () => {
+    const parsed = readBankedGp(input.value);
+    if (!parsed.ok) {
+      input.value = state.bankedGp ? formatGroupedGp(state.bankedGp) : "";
+      paintCoinAbbrev(abbrevId, state.bankedGp);
+      return;
+    }
+    state.bankedGp = parsed.amount;
+    syncBankedGpGoalFloor();
+    persist();
+    rerender();
+  };
+  input.addEventListener("input", () => {
+    const parsed = readBankedGp(input.value);
+    if (parsed.ok) paintCoinAbbrev(abbrevId, parsed.amount);
+  });
+  input.addEventListener("change", commit);
+  input.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter") return;
+    event.preventDefault();
+    commit();
+  });
 }
 
 function renderAccount() {
@@ -2264,14 +2467,12 @@ function renderAccount() {
             : `<p class="muted source-note">${escapeHtml(dataDateLabel())}. Wiki quests, diaries, and money methods update when a new version of the app is published.</p>`
         }
       </form>
-      <div class="card stack">
-        <h3>Progress backup</h3>
-        <p class="muted">Progress is saved in this browser. Export a file before switching devices or clearing site data.</p>
-        <div class="account-actions">
-          <button type="button" class="ghost" id="export-progress">Export progress</button>
-          <button type="button" class="ghost" id="import-progress">Import progress</button>
+      <div class="card stack banked-card account-banked">
+        <label for="account-banked-gp">Banked GP</label>
+        <div class="banked-row">
+          <input id="account-banked-gp" type="text" inputmode="text" autocomplete="off" value="${state.bankedGp ? formatGroupedGp(state.bankedGp) : ""}" placeholder="0" />
+          ${bankedCoinSummaryHtml("account-banked-osrs", state.bankedGp)}
         </div>
-        <input class="hidden" id="import-file" type="file" accept="application/json,.json" />
       </div>
       <div class="account-stats">
         <article class="skill-card account-skill account-stat"><div class="account-skill-top"><div class="account-skill-id">${imgTag("Skills_icon.png", "Total level")}<div class="meta">Total level</div></div><strong>${totals.totalLevel}</strong></div></article>
@@ -2296,7 +2497,7 @@ function renderAccount() {
           }).join("")}
         </div>
       </div>
-      <div class="card stack">
+      <div class="card stack account-hiscores">
         <p class="hiscores-player">${escapeHtml(state.player || "Not synced")}</p>
         <div class="toolbar">
           <h3>Hiscores</h3>
@@ -2313,6 +2514,15 @@ function renderAccount() {
         </div>
         <p class="muted">Only activities this account has a hiscores score for are listed.</p>
         <div class="stack" id="activity-list"></div>
+      </div>
+      <div class="card stack account-backup">
+        <h3>Progress backup</h3>
+        <p class="muted">Progress is saved in this browser. Export a file before switching devices or clearing site data.</p>
+        <div class="account-actions">
+          <button type="button" class="ghost" id="export-progress">Export progress</button>
+          <button type="button" class="ghost" id="import-progress">Import progress</button>
+        </div>
+        <input class="hidden" id="import-file" type="file" accept="application/json,.json" />
       </div>
       <div class="card stack account-about">
         <h3>About</h3>
@@ -2346,6 +2556,7 @@ function renderAccount() {
 
   bindAccountSkillTips();
   bindF2pToggle("account-f2p");
+  bindBankedGpField("account-banked-gp", "account-banked-osrs", renderAccount);
   document.getElementById("sync-form").addEventListener("submit", onSync);
   document.getElementById("refresh-app")?.addEventListener("click", refreshAppData);
   document.getElementById("export-progress").addEventListener("click", exportProgress);
@@ -3647,8 +3858,8 @@ function paintMoneyList(list, methods) {
         : `<div class="card empty">No methods match the current filters. Turn off "only methods you meet the requirements for" or widen the Category and Intensity filters to review more methods.</div>`;
   } else {
     methods.forEach((method) => list.appendChild(moneyCard(method)));
-    bindMoneyProfitTips();
-    bindMoneyKphInputs();
+    bindMoneyProfitTips(list);
+    bindMoneyKphInputs(list);
   }
 }
 
@@ -3745,12 +3956,18 @@ function liveCapital(method) {
 
 function valueOf(items, kph, selling) {
   return (items || []).reduce((sum, item) => {
-    const price = priceOf(item.name);
-    if (!price) return sum;
+    const priced = methodItemPrice(item, selling);
+    if (!priced) return sum;
     const qty = item.perHour ? item.qty : item.qty * kph;
-    const taxed = selling ? geTax(price) : price;
-    return sum + taxed * qty;
+    return sum + priced * qty;
   }, 0);
+}
+
+function methodItemPrice(item, selling) {
+  const live = priceOf(item?.name);
+  if (live) return selling ? geTax(live) : live;
+  const guide = Number(item?.value) || 0;
+  return guide > 0 ? guide : 0;
 }
 
 function hourlyItemQty(item, method) {
@@ -4581,6 +4798,7 @@ function persist() {
       hideCompletedGoals: state.hideCompletedGoals,
       hideCompletedGoalsDefault: state.hideCompletedGoalsDefault,
       f2pOnly: state.f2pOnly,
+      goal200m: state.goal200m,
       questFilter: state.f2pOnly ? "f2p" : "all",
       skillSort: state.skillSort,
       skillDir: state.skillDir,
@@ -4590,6 +4808,8 @@ function persist() {
       bankedGp: state.bankedGp,
       moneyGpHrAsk: state.moneyGpHrAsk,
       moneyGpHrRange: state.moneyGpHrRange,
+      moneyBankedGoalOpen: state.moneyBankedGoalOpen,
+      bankedGpGoal: state.bankedGpGoal,
       moneySearchOpen: state.moneySearchOpen,
       moneyCategories: state.moneyCategories,
       moneyIntensities: state.moneyIntensities,
@@ -4635,6 +4855,7 @@ function restore() {
           ? saved.hideCompletedGoalsDefault !== false
           : saved.hideCompletedQuests !== false,
       f2pOnly: Boolean(saved.f2pOnly) || saved.questFilter === "f2p" || Boolean(saved.moneyF2pOnly),
+      goal200m: Boolean(saved.goal200m),
       questFilter: Boolean(saved.f2pOnly) || saved.questFilter === "f2p" || Boolean(saved.moneyF2pOnly) ? "f2p" : "all",
       skillSort: ["level", "xp", "time", "next", "maxed"].includes(saved.skillSort) ? (saved.skillSort === "next" ? "time" : saved.skillSort) : "xp",
       skillDir: saved.skillDir === "asc" ? "asc" : "desc",
@@ -4644,6 +4865,8 @@ function restore() {
       bankedGp: Number(saved.bankedGp) || 0,
       moneyGpHrAsk: Boolean(saved.moneyGpHrAsk),
       moneyGpHrRange: MONEY_GP_HR_RANGES.some((range) => range.id === saved.moneyGpHrRange) ? saved.moneyGpHrRange : "",
+      moneyBankedGoalOpen: Boolean(saved.moneyBankedGoalOpen),
+      bankedGpGoal: Number(saved.bankedGpGoal) || 0,
       moneySearchOpen: Boolean(saved.moneySearchOpen),
       moneyCategories: Array.isArray(saved.moneyCategories) ? saved.moneyCategories.filter((name) => typeof name === "string") : null,
       moneyIntensities: Array.isArray(saved.moneyIntensities)
@@ -4661,6 +4884,7 @@ function restore() {
       const entry = saved.skills?.[skill.id];
       if (entry) state.skills[skill.id] = normalizeSkill(skill.id, entry.level, entry.xp);
     }
+    syncBankedGpGoalFloor();
   } catch {
     // Ignore broken local data.
   }

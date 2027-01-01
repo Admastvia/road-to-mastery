@@ -527,6 +527,7 @@ def load_money() -> list[dict]:
                         "name": item.get("name"),
                         "qty": float(item.get("qty") or 0),
                         "perHour": bool(item.get("isph")),
+                        "value": float(item.get("value") or 0),
                     }
                     for item in inputs
                     if item.get("name")
@@ -536,6 +537,7 @@ def load_money() -> list[dict]:
                         "name": item.get("name"),
                         "qty": float(item.get("qty") or 0),
                         "perHour": bool(item.get("isph")),
+                        "value": float(item.get("value") or 0),
                     }
                     for item in outputs
                     if item.get("name")
