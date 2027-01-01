@@ -28,6 +28,8 @@ Local sync reads the official hiscores. Wise Old Man is used only if that lookup
 
 Version 1.1 adds the laptop layout. The app chooses mobile or desktop from the screen width, so a later pass can adjust defaults from how the app is actually used.
 
+Version 1.1.1 updates Play Log requirement pills as soon as earlier quests are marked complete, and restyles the GP/hr range menu. Choosing “Choose a range” restores the previous method list.
+
 ## Backup progress
 
 Progress is saved in this browser. On Account, use **Export progress** to download a backup and **Import progress** to restore it on another device or browser.

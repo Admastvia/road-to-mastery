@@ -1,7 +1,7 @@
 const STORAGE_KEY = "osrs-road-to-mastery-v2";
 const LEGACY_STORAGE_KEY = "osrs-road-to-max-v2";
 const FEEDBACK_REPO = "Admastvia/road-to-mastery";
-const APP_VERSION = "1.1.0";
+const APP_VERSION = "1.1.1";
 const DESKTOP_LAYOUT = window.matchMedia("(min-width: 960px)");
 const MAX_LEVEL = 99;
 const MAX_XP = 200_000_000;
@@ -75,6 +75,7 @@ const state = {
   bankedGp: 0,
   moneyGpHrAsk: false,
   moneyGpHrRange: "",
+  moneyOnlyUsableBeforeRange: null,
   moneyBankedGoalOpen: false,
   bankedGpGoal: 0,
   moneySearchOpen: false,
@@ -150,6 +151,7 @@ let loadingPrices = false;
 let loadingItemCatalogs = false;
 let moneySearchQuery = "";
 let moneyCategoryOpen = false;
+let moneyGpHrRangeOpen = false;
 const skillGuides = {};
 const skillMethodQueries = {};
 const skillLevelGoals = {};
@@ -217,6 +219,7 @@ function bindChrome() {
   document.addEventListener("pointerdown", hideSkillTipOnOutside);
   document.addEventListener("pointerdown", hidePlaySearchOnOutside);
   document.addEventListener("pointerdown", hideMoneyCategoryOnOutside);
+  document.addEventListener("pointerdown", hideMoneyGpHrRangeOnOutside);
   document.getElementById("confirm-cancel").addEventListener("click", closeConfirm);
   document.getElementById("confirm-ok").addEventListener("click", () => {
     const action = confirmAction;
@@ -1732,14 +1735,8 @@ function renderMoney() {
         ${
           state.moneyGpHrAsk
             ? `<div class="gphr-ask">
-          <label for="gphr-range">How much GP/hr do you want?</label>
-          <select id="gphr-range">
-            <option value="">Choose a range</option>
-            ${MONEY_GP_HR_RANGES.map(
-              (range) =>
-                `<option value="${range.id}" ${state.moneyGpHrRange === range.id ? "selected" : ""}>${escapeHtml(range.label)}</option>`
-            ).join("")}
-          </select>
+          <label id="gphr-range-label" for="gphr-range">How much GP/hr do you want?</label>
+          ${moneyGpHrRangeHtml()}
         </div>`
             : ""
         }
@@ -1801,7 +1798,8 @@ function renderMoney() {
   bindF2pToggle("money-f2p");
   document.getElementById("gphr-ask").addEventListener("click", () => {
     state.moneyGpHrAsk = !state.moneyGpHrAsk;
-    if (!state.moneyGpHrAsk) state.moneyGpHrRange = "";
+    moneyGpHrRangeOpen = false;
+    if (!state.moneyGpHrAsk) clearMoneyGpHrRange();
     persist();
     renderMoney();
   });
@@ -1849,15 +1847,7 @@ function renderMoney() {
     renderMoney();
     if (state.moneySearchOpen) document.getElementById("money-search")?.focus();
   });
-  const rangeSelect = document.getElementById("gphr-range");
-  if (rangeSelect) {
-    rangeSelect.addEventListener("change", (event) => {
-      state.moneyGpHrRange = event.target.value;
-      if (state.moneyGpHrRange) state.onlyUsableMoney = false;
-      persist();
-      renderMoney();
-    });
-  }
+  bindMoneyGpHrRange();
   bindBankedGpField("banked-gp", "banked-osrs", renderMoney);
   const search = document.getElementById("money-search");
   if (search) {
@@ -2219,6 +2209,90 @@ function hideMoneyCategoryOnOutside(event) {
   if (event.target.closest(".money-category-filter")) return;
   moneyCategoryOpen = false;
   if (state.tab === "money") renderMoney();
+}
+
+function hideMoneyGpHrRangeOnOutside(event) {
+  if (!moneyGpHrRangeOpen) return;
+  if (event.target.closest(".gphr-range")) return;
+  moneyGpHrRangeOpen = false;
+  if (state.tab === "money") renderMoney();
+}
+
+function moneyGpHrRangeLabel() {
+  return MONEY_GP_HR_RANGES.find((range) => range.id === state.moneyGpHrRange)?.label || "Choose a range";
+}
+
+function moneyGpHrRangeHtml() {
+  const choices = [{ id: "", label: "Choose a range" }, ...MONEY_GP_HR_RANGES];
+  return `
+    <div class="gphr-range">
+      <button type="button" class="gphr-range-toggle" id="gphr-range" aria-labelledby="gphr-range-label" aria-haspopup="listbox" aria-expanded="${moneyGpHrRangeOpen ? "true" : "false"}">
+        <span>${escapeHtml(moneyGpHrRangeLabel())}</span>
+      </button>
+      ${
+        moneyGpHrRangeOpen
+          ? `<div class="gphr-range-menu" id="gphr-range-menu" role="listbox" aria-labelledby="gphr-range-label">
+        ${choices
+          .map((range) => {
+            const selected = state.moneyGpHrRange === range.id;
+            return `<button type="button" class="gphr-range-option${selected ? " is-selected" : ""}" role="option" data-range="${escapeHtml(range.id)}" aria-selected="${selected ? "true" : "false"}">${escapeHtml(range.label)}</button>`;
+          })
+          .join("")}
+      </div>`
+          : ""
+      }
+    </div>
+  `;
+}
+
+function bindMoneyGpHrRange() {
+  const toggle = document.getElementById("gphr-range");
+  if (!toggle) return;
+  toggle.addEventListener("click", () => {
+    moneyGpHrRangeOpen = !moneyGpHrRangeOpen;
+    moneyCategoryOpen = false;
+    renderMoney();
+    if (moneyGpHrRangeOpen) document.querySelector(".gphr-range-option.is-selected")?.focus();
+  });
+  toggle.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !moneyGpHrRangeOpen) return;
+    event.preventDefault();
+    moneyGpHrRangeOpen = false;
+    renderMoney();
+    document.getElementById("gphr-range")?.focus();
+  });
+  document.querySelectorAll(".gphr-range-option").forEach((button) => {
+    button.addEventListener("click", () => setMoneyGpHrRange(button.dataset.range || ""));
+    button.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      event.preventDefault();
+      moneyGpHrRangeOpen = false;
+      renderMoney();
+      document.getElementById("gphr-range")?.focus();
+    });
+  });
+}
+
+function setMoneyGpHrRange(next) {
+  const value = MONEY_GP_HR_RANGES.some((range) => range.id === next) ? next : "";
+  if (value) {
+    if (!state.moneyGpHrRange) state.moneyOnlyUsableBeforeRange = state.onlyUsableMoney;
+    state.onlyUsableMoney = false;
+  } else {
+    clearMoneyGpHrRange();
+  }
+  state.moneyGpHrRange = value;
+  moneyGpHrRangeOpen = false;
+  persist();
+  renderMoney();
+}
+
+function clearMoneyGpHrRange() {
+  if (state.moneyGpHrRange && typeof state.moneyOnlyUsableBeforeRange === "boolean") {
+    state.onlyUsableMoney = state.moneyOnlyUsableBeforeRange;
+  }
+  state.moneyGpHrRange = "";
+  state.moneyOnlyUsableBeforeRange = null;
 }
 
 function hideSkillTipOnOutside(event) {
@@ -3190,10 +3264,31 @@ function setComplete(item, done) {
   }
   persist();
   if (done && state.tab === "play") {
+    refreshPlayRequirementPills();
     startPlayClear(item);
     return;
   }
   render();
+}
+
+function refreshPlayRequirementPills() {
+  for (const card of document.querySelectorAll("#play-list .log-card")) {
+    if (card.classList.contains("is-clearing") || card.classList.contains("is-complete")) continue;
+    const item = state.playLog.find((entry) => entry.id === card.dataset.id);
+    if (!item || isComplete(item)) continue;
+    const quest = item.type === "quest" || item.type === "miniquest" ? findQuest(item.title) : null;
+    const status = playItemStatus(item);
+    if (!status) continue;
+    const html = statusPillsHtml(status, quest, item);
+    const row = card.querySelector(".meta-row");
+    if (row) {
+      row.querySelectorAll(".pill").forEach((pill) => pill.remove());
+      row.querySelector(".why")?.insertAdjacentHTML("afterend", html);
+    }
+    const pills = card.querySelector(".pills");
+    if (pills) pills.innerHTML = html;
+    bindQuestJump(card, quest, item);
+  }
 }
 
 function playClearTone(item) {
@@ -4808,6 +4903,7 @@ function persist() {
       bankedGp: state.bankedGp,
       moneyGpHrAsk: state.moneyGpHrAsk,
       moneyGpHrRange: state.moneyGpHrRange,
+      moneyOnlyUsableBeforeRange: state.moneyOnlyUsableBeforeRange,
       moneyBankedGoalOpen: state.moneyBankedGoalOpen,
       bankedGpGoal: state.bankedGpGoal,
       moneySearchOpen: state.moneySearchOpen,
@@ -4865,6 +4961,7 @@ function restore() {
       bankedGp: Number(saved.bankedGp) || 0,
       moneyGpHrAsk: Boolean(saved.moneyGpHrAsk),
       moneyGpHrRange: MONEY_GP_HR_RANGES.some((range) => range.id === saved.moneyGpHrRange) ? saved.moneyGpHrRange : "",
+      moneyOnlyUsableBeforeRange: typeof saved.moneyOnlyUsableBeforeRange === "boolean" ? saved.moneyOnlyUsableBeforeRange : null,
       moneyBankedGoalOpen: Boolean(saved.moneyBankedGoalOpen),
       bankedGpGoal: Number(saved.bankedGpGoal) || 0,
       moneySearchOpen: Boolean(saved.moneySearchOpen),
