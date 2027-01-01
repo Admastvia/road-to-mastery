@@ -1741,6 +1741,8 @@ html[data-layout="desktop"] .nav-btn {
   gap: 12px;
   padding: 12px 14px;
   text-align: left;
+  font-size: 32px;
+  line-height: 32px;
 }
 
 html[data-layout="desktop"] .float-actions {
