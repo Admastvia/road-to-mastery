@@ -30,6 +30,8 @@ Version 1.1 adds the laptop layout. The app chooses mobile or desktop from the s
 
 Version 1.1.1 updates Play Log requirement pills as soon as earlier quests are marked complete, and restyles the GP/hr range menu. Choosing “Choose a range” restores the previous method list.
 
+Version 1.1.2 marks money methods when a Grand Exchange buy limit or output volume makes the hourly rate hard to sustain, and scales the displayed GP/hr to that sustainable rate.
+
 ## Backup progress
 
 Progress is saved in this browser. On Account, use **Export progress** to download a backup and **Import progress** to restore it on another device or browser.

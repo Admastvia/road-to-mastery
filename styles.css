@@ -957,7 +957,12 @@ body.is-reordering {
   cursor: pointer;
 }
 
-.low-volume {
+.low-volume,
+.ge-limit {
+  color: var(--warn);
+}
+
+.ge-limit-line {
   color: var(--warn);
 }
 

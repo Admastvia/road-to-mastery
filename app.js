@@ -1,7 +1,7 @@
 const STORAGE_KEY = "osrs-road-to-mastery-v2";
 const LEGACY_STORAGE_KEY = "osrs-road-to-max-v2";
 const FEEDBACK_REPO = "Admastvia/road-to-mastery";
-const APP_VERSION = "1.1.1";
+const APP_VERSION = "1.1.2";
 const DESKTOP_LAYOUT = window.matchMedia("(min-width: 960px)");
 const MAX_LEVEL = 99;
 const MAX_XP = 200_000_000;
@@ -138,7 +138,7 @@ let moneyTipAnchor = null;
 let moneyTipHideTimer = 0;
 const MONEY_INTENSITIES = ["Low", "Moderate", "High"];
 const MONEY_PROFIT_TIP =
-  'Displayed net profit may differ from the <span class="osrs-yellow">wiki guide</span>. Road to Mastery uses <span class="osrs-yellow">live GE prices</span> on inputs and outputs, and uses each wiki method\'s hourly quantities. Items with no Grand Exchange price use that method\'s <span class="osrs-yellow">money making guide unit price</span>. If <span class="osrs-orange">banked GP</span> is below a method\'s <span class="osrs-orange">upfront cost</span>, the hourly rate is <span class="osrs-orange">scaled down</span>. <span class="osrs-cyan">Low volume</span> means the GE usually trades fewer of an output than the method produces in an hour, so the hourly rate is scaled down.';
+  'Displayed net profit may differ from the <span class="osrs-yellow">wiki guide</span>. Road to Mastery uses <span class="osrs-yellow">live GE prices</span> on inputs and outputs, and uses each wiki method\'s hourly quantities. Items with no Grand Exchange price use that method\'s <span class="osrs-yellow">money making guide unit price</span>. If <span class="osrs-orange">banked GP</span> is below a method\'s <span class="osrs-orange">upfront cost</span>, the hourly rate is <span class="osrs-orange">scaled down</span>. <span class="osrs-cyan">Low volume</span> means the GE usually trades fewer of an output than the method produces in an hour, so the hourly rate is scaled down. <span class="osrs-cyan">GE buy limit</span> means an input or output has a 4-hour Grand Exchange limit below what the method needs in an hour, so the hourly rate is scaled down.';
 const MONEY_GP_HR_RANGES = [
   { id: "up-500k", label: "Up to 500k", max: 500_000 },
   { id: "up-1m", label: "Up to 1M", max: 1_000_000 },
@@ -2014,6 +2014,7 @@ function moneyMethodDetailsHtml(method) {
     <div class="progress-line money-rate-line">${moneyRateLineHtml(method, banked, scaled)}</div>
     <div class="money-goal-time-slot">${moneyGoalTimeHtml(method)}</div>
     <div class="money-capital-slot">${moneyCapitalHtml(method)}</div>
+    <div class="money-limit-slot">${moneyLimitHtml(method)}</div>
     ${
       method.wikiKph || method.kph
         ? `<label class="money-kph">
@@ -2028,20 +2029,47 @@ function moneyMethodDetailsHtml(method) {
 
 function moneyMetaHtml(method) {
   return `${escapeHtml(method.intensity || "Unknown")} intensity · ${method.members ? "Members" : "Free-to-play"}${moneyCategory(method) ? ` · ${escapeHtml(moneyCategory(method))}` : ""}${
+    method.limitLimited ? ` · <span class="ge-limit">GE buy limit</span>` : ""
+  }${
     method.volumeLimited ? ` · <span class="low-volume">Low volume</span>` : ""
   }`;
 }
 
 function moneyRateLineHtml(method, banked, scaled) {
-  return scaled
-    ? `<span class="capital-line">Est. profit with ${itemImg("Coins")} ${escapeHtml(osrsCoinAbbrev(banked).text)} GP banked. Full rate is <span class="full-rate">${escapeHtml(formatGp(method.profit))}</span> GP/hr</span>`
-    : `Est. profit at the full hourly rate.`;
+  if (scaled) {
+    return `<span class="capital-line">Est. profit with ${itemImg("Coins")} ${escapeHtml(osrsCoinAbbrev(banked).text)} GP banked. Full rate is <span class="full-rate">${escapeHtml(formatGp(method.profit))}</span> GP/hr</span>`;
+  }
+  if (method.limitLimited || method.volumeLimited) {
+    return `Est. profit after Grand Exchange buy limits and output volume.`;
+  }
+  return `Est. profit at the full hourly rate.`;
 }
 
 function moneyCapitalHtml(method) {
   return method.capital
     ? `<div class="progress-line"><span class="capital-line">Upfront capital required: ${itemImg("Coins")} ${escapeHtml(formatGp(method.capital))} GP</span></div>`
     : "";
+}
+
+function moneyLimitHtml(method) {
+  const lines = [];
+  for (const note of method.limitNotes || []) {
+    lines.push(
+      `<div class="progress-line ge-limit-line">GE buy limit: ${escapeHtml(note.name)} can be traded ${escapeHtml(formatCount(note.limit))} every 4 hours, about ${escapeHtml(formatCount(note.limit / 4))} per hour. This rate needs ${escapeHtml(formatCount(note.hourly))} per hour.</div>`
+    );
+  }
+  for (const note of method.volumeNotes || []) {
+    lines.push(
+      `<div class="progress-line ge-limit-line">Output volume: ${escapeHtml(note.name)} usually trades ${escapeHtml(formatCount(note.hourlyVolume))} per hour. This rate makes ${escapeHtml(formatCount(note.hourly))} per hour.</div>`
+    );
+  }
+  return lines.join("");
+}
+
+function formatCount(value) {
+  const amount = Number(value) || 0;
+  if (Math.abs(amount - Math.round(amount)) < 0.05) return formatNumber(Math.round(amount));
+  return amount.toLocaleString("en-US", { maximumFractionDigits: 1 });
 }
 
 function minBankedGpGoal() {
@@ -2157,11 +2185,13 @@ function refreshMoneyCard(card, method) {
   const rate = card.querySelector(".money-rate-line");
   const goalTime = card.querySelector(".money-goal-time-slot");
   const capital = card.querySelector(".money-capital-slot");
+  const limits = card.querySelector(".money-limit-slot");
   if (profit) profit.textContent = formatGp(method.adjusted);
   if (meta) meta.innerHTML = moneyMetaHtml(method);
   if (rate) rate.innerHTML = moneyRateLineHtml(method, banked, scaled);
   if (goalTime) goalTime.innerHTML = moneyGoalTimeHtml(method);
   if (capital) capital.innerHTML = moneyCapitalHtml(method);
+  if (limits) limits.innerHTML = moneyLimitHtml(method);
 }
 
 function bindAccountSkillTips() {
@@ -3995,13 +4025,20 @@ function evaluateMethod(method) {
   const capitalScale = capital > 0 && state.bankedGp > 0 ? Math.min(1, state.bankedGp / capital) : 1;
   const fullVolumeScale = methodVolumeScale(rated, 1);
   const liveVolumeScale = methodVolumeScale(rated, capitalScale);
-  const profit = Math.round(theoretical * fullVolumeScale);
+  const fullLimitScale = methodLimitScale(rated, 1);
+  const liveLimitScale = methodLimitScale(rated, capitalScale);
+  const fullMarketScale = Math.min(fullVolumeScale, fullLimitScale);
+  const liveMarketScale = Math.min(liveVolumeScale, liveLimitScale);
+  const profit = Math.round(theoretical * fullMarketScale);
   return {
     ...rated,
     profit,
     capital,
-    adjusted: Math.round(theoretical * capitalScale * liveVolumeScale),
+    adjusted: Math.round(theoretical * capitalScale * liveMarketScale),
     volumeLimited: liveVolumeScale < 1,
+    limitLimited: liveLimitScale < 1,
+    volumeNotes: methodVolumeNotes(rated, capitalScale),
+    limitNotes: methodLimitNotes(rated, capitalScale),
     eligible: methodEligible(rated),
   };
 }
@@ -4074,18 +4111,81 @@ function methodVolumeScale(method, capitalScale) {
   if (!Object.keys(data.volumes).length) return 1;
   let scale = 1;
   for (const item of method.outputs || []) {
-    const name = String(item?.name || "");
-    if (!name || name === "Coins") continue;
-    const id = itemId(name);
-    if (!id || !Object.prototype.hasOwnProperty.call(data.volumes, id)) continue;
-    const daily = Number(data.volumes[id]) || 0;
-    const hourly = hourlyItemQty(item, method) * capitalScale;
-    if (hourly <= 0) continue;
-    const capacity = daily > 0 ? daily / 24 : 0;
-    const itemScale = capacity > 0 ? Math.min(1, capacity / hourly) : 0;
+    const note = volumeNoteFor(item, method, capitalScale);
+    if (!note) continue;
+    const itemScale = note.hourlyVolume > 0 ? Math.min(1, note.hourlyVolume / note.hourly) : 0;
     if (itemScale < scale) scale = itemScale;
   }
   return scale;
+}
+
+function methodVolumeNotes(method, capitalScale) {
+  if (!Object.keys(data.volumes).length) return [];
+  const notes = [];
+  for (const item of method.outputs || []) {
+    const note = volumeNoteFor(item, method, capitalScale);
+    if (note && note.hourlyVolume < note.hourly) notes.push(note);
+  }
+  return notes;
+}
+
+function volumeNoteFor(item, method, capitalScale) {
+  const name = String(item?.name || "");
+  if (!name || name === "Coins") return null;
+  const id = itemId(name);
+  if (!id || !Object.prototype.hasOwnProperty.call(data.volumes, id)) return null;
+  const hourly = hourlyItemQty(item, method) * capitalScale;
+  if (hourly <= 0) return null;
+  const daily = Number(data.volumes[id]) || 0;
+  return { name, hourly, hourlyVolume: daily > 0 ? daily / 24 : 0 };
+}
+
+function methodLimitScale(method, capitalScale) {
+  if (!data.mapping.length) return 1;
+  let scale = 1;
+  for (const note of methodLimitNotes(method, capitalScale, true)) {
+    const capacity = note.limit > 0 ? note.limit / 4 : 0;
+    const itemScale = capacity > 0 ? Math.min(1, capacity / note.hourly) : 0;
+    if (itemScale < scale) scale = itemScale;
+  }
+  return scale;
+}
+
+function methodLimitNotes(method, capitalScale, includeFitting = false) {
+  if (!data.mapping.length) return [];
+  const notes = [];
+  const seen = new Set();
+  for (const item of [...(method.inputs || []), ...(method.outputs || [])]) {
+    const name = String(item?.name || "");
+    if (!name || name === "Coins") continue;
+    const key = name.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const limit = itemGeLimit(name);
+    if (limit == null) continue;
+    const hourly = methodItemHourly(method, name) * capitalScale;
+    if (hourly <= 0) continue;
+    if (!includeFitting && hourly <= (limit > 0 ? limit / 4 : 0)) continue;
+    notes.push({ name, limit, hourly });
+  }
+  return notes;
+}
+
+function methodItemHourly(method, name) {
+  const key = String(name || "").toLowerCase();
+  let hourly = 0;
+  for (const item of [...(method.inputs || []), ...(method.outputs || [])]) {
+    if (String(item?.name || "").toLowerCase() !== key) continue;
+    hourly = Math.max(hourly, hourlyItemQty(item, method));
+  }
+  return hourly;
+}
+
+function itemGeLimit(name) {
+  const hit = mappingEntry(name);
+  if (!hit || hit.limit == null || hit.limit === "") return null;
+  const limit = Number(hit.limit);
+  return Number.isFinite(limit) ? limit : null;
 }
 
 function priceOf(name) {
